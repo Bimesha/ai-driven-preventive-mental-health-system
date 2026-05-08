@@ -1,0 +1,92 @@
+[
+  {
+    "rank": 1,
+    "feature": "Help-seeking behavior",
+    "importance": 0.053027946713599665,
+    "mean_shap": -0.006240288563844413,
+    "direction": "negative",
+    "class": "High",
+    "class_label": 2
+  },
+  {
+    "rank": 2,
+    "feature": "Screen time",
+    "importance": 0.032528177902586795,
+    "mean_shap": -0.00028224108773707165,
+    "direction": "negative",
+    "class": "High",
+    "class_label": 2
+  },
+  {
+    "rank": 3,
+    "feature": "Sleep duration",
+    "importance": 0.025859278898704288,
+    "mean_shap": -0.0005314545292527979,
+    "direction": "negative",
+    "class": "High",
+    "class_label": 2
+  },
+  {
+    "rank": 4,
+    "feature": "Physical activity",
+    "importance": 0.023000403293909007,
+    "mean_shap": -0.0010541909707021014,
+    "direction": "negative",
+    "class": "High",
+    "class_label": 2
+  },
+  {
+    "rank": 5,
+    "feature": "Meal regularity",
+    "importance": 0.01643965595416577,
+    "mean_shap": 0.0005072698377651183,
+    "direction": "positive",
+    "class": "High",
+    "class_label": 2
+  },
+  {
+    "rank": 6,
+    "feature": "Social interaction",
+    "importance": 0.015461856457080324,
+    "mean_shap": -2.477652582789187e-06,
+    "direction": "negative",
+    "class": "High",
+    "class_label": 2
+  },
+  {
+    "rank": 7,
+    "feature": "Age",
+    "importance": 0.007960674701637246,
+    "mean_shap": -0.001768135807596774,
+    "direction": "negative",
+    "class": "High",
+    "class_label": 2
+  },
+  {
+    "rank": 8,
+    "feature": "Year of study",
+    "importance": 0.007869046915305624,
+    "mean_shap": -9.386636427032784e-05,
+    "direction": "negative",
+    "class": "High",
+    "class_label": 2
+  },
+  {
+    "rank": 9,
+    "feature": "Gender",
+    "importance": 0.004267485057321419,
+    "mean_shap": -0.0002262807610461915,
+    "direction": "negative",
+    "class": "High",
+    "class_label": 2
+  },
+  {
+    "rank": 10,
+    "feature": "cat__Preferred_Support_Journaling",
+    "importance": 0.0035238834507904937,
+    "mean_shap": -0.0003220283066444093,
+    "direction": "negative",
+    "class": "High",
+    "class_label": 2
+  }
+]

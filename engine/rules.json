@@ -1,0 +1,274 @@
+{
+  "metadata": {
+    "name": "Realistic mental health micro-intervention rules",
+    "version": "2.0",
+    "purpose": "Structured rule base for preventive, early-support, and escalation recommendations for university students."
+  },
+  "rules": [
+    {
+      "id": "low_maintain_routine",
+      "title": "Maintain protective daily habits",
+      "category": "prevention",
+      "priority": 1,
+      "severities": ["Low"],
+      "conditions": [],
+      "rationale": "Even when the model predicts low current risk, consistent routines help prevent deterioration during busy academic periods.",
+      "recommendations": [
+        "Maintain your current routine by protecting sleep, regular meals, movement, and at least one meaningful social interaction during the week.",
+        "Do a short weekly self-check on stress, sleep, and workload so early warning signs are noticed before they build up."
+      ],
+      "support_adaptations": {
+        "Journaling": "A 3-line weekly journal can help you notice small changes in mood and routine.",
+        "Motivational text": "Use one short positive reminder each morning to keep your routine steady.",
+        "Short videos": "Short evidence-based wellness videos may help you stay engaged with healthy habits.",
+        "Talking to someone": "A brief check-in with a trusted friend can help maintain emotional balance."
+      }
+    },
+    {
+      "id": "low_sleep_screen_prevention",
+      "title": "Preventive sleep and screen reset",
+      "category": "sleep",
+      "priority": 2,
+      "severities": ["Low"],
+      "conditions": [
+        {"source": "flag", "key": "poor_sleep", "operator": "eq", "value": true},
+        {"source": "flag", "key": "high_screen", "operator": "eq", "value": true}
+      ],
+      "rationale": "Poor sleep combined with high screen time is a common early warning pattern even when overall predicted risk is still low.",
+      "recommendations": [
+        "Try a light digital wind-down routine at night: stop non-essential screen use 30 to 60 minutes before sleep and keep a more regular bedtime."
+      ],
+      "support_adaptations": {
+        "Short videos": "A short sleep-hygiene video may be more engaging than text-based advice for this goal."
+      }
+    },
+    {
+      "id": "moderate_early_support",
+      "title": "Early support and stabilization",
+      "category": "general_support",
+      "priority": 1,
+      "severities": ["Moderate"],
+      "conditions": [],
+      "rationale": "Moderate-risk students benefit from early intervention before distress becomes more persistent or disabling.",
+      "recommendations": [
+        "Use one short daily regulation strategy such as breathing, grounding, or journaling for 5 minutes to reduce emotional overload.",
+        "Break academic tasks into smaller steps and focus on the next manageable action instead of the full workload.",
+        "Arrange one supportive conversation this week with a trusted friend, mentor, or family member rather than dealing with stress alone."
+      ],
+      "support_adaptations": {
+        "Journaling": "A simple mood-and-task journal can help you notice stress patterns and triggers.",
+        "Motivational text": "Daily text reminders may help you stay consistent with small coping actions.",
+        "Short videos": "Short guided breathing or grounding videos may be helpful when concentration feels low.",
+        "Talking to someone": "A brief check-in conversation may help reduce isolation and improve follow-through."
+      }
+    },
+    {
+      "id": "moderate_sleep_repair",
+      "title": "Repair short sleep pattern",
+      "category": "sleep",
+      "priority": 2,
+      "severities": ["Moderate", "High"],
+      "conditions": [
+        {"source": "flag", "key": "poor_sleep", "operator": "eq", "value": true}
+      ],
+      "rationale": "Short or inconsistent sleep can worsen emotional reactivity, concentration, and coping capacity.",
+      "recommendations": [
+        "Aim for a more stable sleep window this week by keeping bedtime and wake time as consistent as possible, even on busy days.",
+        "Avoid starting demanding study or social media use right before sleep because it often keeps the mind activated for longer."
+      ],
+      "support_adaptations": {
+        "Journaling": "A short pre-sleep brain-dump note can reduce racing thoughts at bedtime.",
+        "Short videos": "Use a short relaxation or breathing video as part of your bedtime routine."
+      }
+    },
+    {
+      "id": "high_sleep_urgent",
+      "title": "Urgent sleep protection",
+      "category": "sleep",
+      "priority": 1,
+      "severities": ["High", "Critical"],
+      "conditions": [
+        {"source": "flag", "key": "very_poor_sleep", "operator": "eq", "value": true}
+      ],
+      "rationale": "Sleeping less than 4 hours regularly can strongly affect mood regulation, academic functioning, and overall resilience.",
+      "recommendations": [
+        "Protect tonight's sleep as a priority by reducing stimulation, stopping non-essential late-night activity, and asking for help with tasks if needed.",
+        "If severe sleep disruption has continued for several days, discuss it with a counselor, doctor, or other qualified support person."
+      ],
+      "support_adaptations": {
+        "Talking to someone": "Tell one trusted person that your sleep has been poor so they can support changes in routine and workload."
+      }
+    },
+    {
+      "id": "moderate_screen_management",
+      "title": "Reduce high screen exposure",
+      "category": "screen_time",
+      "priority": 3,
+      "severities": ["Moderate", "High"],
+      "conditions": [
+        {"source": "flag", "key": "high_screen", "operator": "eq", "value": true}
+      ],
+      "rationale": "High recreational or unstructured screen use can interfere with sleep, attention, and emotional recovery.",
+      "recommendations": [
+        "Set one realistic screen boundary, such as app timers, a no-phone study block, or a fixed off-screen break every hour."
+      ],
+      "support_adaptations": {
+        "Motivational text": "Short reminder texts can help you stick to screen-time boundaries.",
+        "Short videos": "Use short support videos intentionally, but avoid passive scrolling when feeling overwhelmed."
+      }
+    },
+    {
+      "id": "high_screen_overload",
+      "title": "Reduce severe screen overload",
+      "category": "screen_time",
+      "priority": 2,
+      "severities": ["High", "Critical"],
+      "conditions": [
+        {"source": "flag", "key": "very_high_screen", "operator": "eq", "value": true}
+      ],
+      "rationale": "Very high screen time may reflect avoidance, disrupted rest, or cognitive overload.",
+      "recommendations": [
+        "Cut non-essential screen exposure for the next few days and replace part of that time with rest, light movement, or direct contact with a trusted person."
+      ],
+      "support_adaptations": {
+        "Talking to someone": "Ask someone close to you to help you stay accountable for reducing late-night or stress-driven screen use."
+      }
+    },
+    {
+      "id": "moderate_activity_activation",
+      "title": "Use light activity for recovery",
+      "category": "physical_activity",
+      "priority": 4,
+      "severities": ["Moderate", "High"],
+      "conditions": [
+        {"source": "flag", "key": "low_activity", "operator": "eq", "value": true}
+      ],
+      "rationale": "Low movement is often linked with reduced energy, poorer stress recovery, and lower mood regulation.",
+      "recommendations": [
+        "Start with a small, realistic movement goal such as a 10 to 15 minute walk, stretching, or light exercise 3 times this week."
+      ],
+      "support_adaptations": {
+        "Motivational text": "A short activity reminder can help maintain momentum on low-energy days.",
+        "Short videos": "Short guided exercise clips may make it easier to begin."
+      }
+    },
+    {
+      "id": "high_inactivity_concern",
+      "title": "Address complete inactivity",
+      "category": "physical_activity",
+      "priority": 3,
+      "severities": ["High", "Critical"],
+      "conditions": [
+        {"source": "flag", "key": "no_activity", "operator": "eq", "value": true}
+      ],
+      "rationale": "Complete inactivity may signal low energy, demotivation, or significant stress burden.",
+      "recommendations": [
+        "Keep the goal very small at first: stand up, stretch, or walk briefly once or twice a day rather than aiming for a full workout."
+      ],
+      "support_adaptations": {
+        "Talking to someone": "Doing a short walk with a friend can feel easier than trying to restart activity alone."
+      }
+    },
+    {
+      "id": "moderate_social_connection",
+      "title": "Increase supportive contact",
+      "category": "social_connection",
+      "priority": 5,
+      "severities": ["Moderate", "High"],
+      "conditions": [
+        {"source": "flag", "key": "low_social", "operator": "eq", "value": true}
+      ],
+      "rationale": "Lower social interaction can reduce emotional buffering and make academic stress feel heavier.",
+      "recommendations": [
+        "Plan one low-pressure social interaction this week, such as a short check-in message, meal, walk, or conversation with someone supportive."
+      ],
+      "support_adaptations": {
+        "Talking to someone": "Direct conversation is likely to be the most useful support channel for this profile."
+      }
+    },
+    {
+      "id": "high_isolation_risk",
+      "title": "Reduce isolation risk",
+      "category": "social_connection",
+      "priority": 2,
+      "severities": ["High", "Critical"],
+      "conditions": [
+        {"source": "flag", "key": "very_low_social", "operator": "eq", "value": true}
+      ],
+      "rationale": "Severe isolation can make distress harder to manage and may reduce the chance of help-seeking.",
+      "recommendations": [
+        "Avoid managing everything alone. Ask one trusted person to check in with you regularly over the next few days."
+      ],
+      "support_adaptations": {
+        "Talking to someone": "This support preference is a good fit here—try using it directly rather than postponing contact."
+      }
+    },
+    {
+      "id": "moderate_meal_regularization",
+      "title": "Rebuild meal regularity",
+      "category": "nutrition",
+      "priority": 6,
+      "severities": ["Moderate", "High"],
+      "conditions": [
+        {"source": "flag", "key": "irregular_meals", "operator": "eq", "value": true}
+      ],
+      "rationale": "Irregular eating can worsen fatigue, irritability, and concentration problems during stressful academic periods.",
+      "recommendations": [
+        "Try to re-establish a simple eating structure, even if it starts with one predictable meal or snack time each day."
+      ],
+      "support_adaptations": {
+        "Motivational text": "Meal reminders may help if irregular eating is caused by being busy or distracted."
+      }
+    },
+    {
+      "id": "high_help_seeking_prompt",
+      "title": "Prompt formal help-seeking",
+      "category": "help_seeking",
+      "priority": 1,
+      "severities": ["High"],
+      "conditions": [
+        {"source": "flag", "key": "not_help_seeking", "operator": "eq", "value": true}
+      ],
+      "rationale": "High-risk students who are not yet seeking support may benefit from earlier referral before the situation worsens.",
+      "recommendations": [
+        "Please consider contacting a university counselor, student support officer, or another qualified support service soon rather than waiting for symptoms to intensify."
+      ],
+      "support_adaptations": {
+        "Talking to someone": "You could ask a trusted person to help you make first contact with support services."
+      }
+    },
+    {
+      "id": "critical_urgent_support",
+      "title": "Urgent support and safety planning",
+      "category": "urgent_support",
+      "priority": 1,
+      "severities": ["Critical"],
+      "conditions": [],
+      "rationale": "Critical-risk students require urgent human support, close follow-up, and clear escalation guidance.",
+      "recommendations": [
+        "Urgent support is recommended. Contact a university counselor, mental-health professional, or another trusted responsible adult as soon as possible.",
+        "Do not try to handle this alone. Tell someone you trust today and ask them to stay involved while you seek support."
+      ],
+      "support_adaptations": {
+        "Talking to someone": "Use your preferred support style immediately by contacting someone directly today."
+      }
+    },
+    {
+      "id": "critical_crisis_guidance",
+      "title": "Immediate crisis guidance",
+      "category": "crisis",
+      "priority": 0,
+      "severities": ["Critical"],
+      "conditions": [
+        {"source": "flag", "key": "not_help_seeking", "operator": "eq", "value": true}
+      ],
+      "rationale": "When critical-risk students are not currently seeking help, the response should clearly emphasize immediate escalation pathways.",
+      "recommendations": [
+        "If you feel unsafe, unable to cope, or at risk of harming yourself, contact emergency services or an immediate crisis support resource right away and do not stay alone."
+      ],
+      "support_adaptations": {
+        "Talking to someone": "Ask the first trusted person you reach to help you connect with urgent professional support immediately."
+      }
+    }
+  ]
+}

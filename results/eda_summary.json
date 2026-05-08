@@ -1,0 +1,44 @@
+{
+  "dataset_info": {
+    "total_samples": 500,
+    "total_features": 45,
+    "at_risk_percentage": 71.8,
+    "not_at_risk_count": 141,
+    "at_risk_count": 359
+  },
+  "dass_statistics": {
+    "depression": {
+      "mean": 18.904,
+      "std": 13.462587661109811,
+      "min": 0.0,
+      "max": 42.0
+    },
+    "anxiety": {
+      "mean": 19.264,
+      "std": 13.6184149757931,
+      "min": 0.0,
+      "max": 42.0
+    },
+    "stress": {
+      "mean": 19.356,
+      "std": 13.692634533973434,
+      "min": 0.0,
+      "max": 42.0
+    }
+  },
+  "available_lifestyle_features": [
+    "age"
+  ],
+  "data_quality": {
+    "missing_values_total": 178,
+    "missing_columns": [
+      "Optional_Text"
+    ]
+  },
+  "risk_class_distribution": {
+    "Critical": 234,
+    "Not-At-Risk": 141,
+    "Moderate": 91,
+    "High": 34
+  }
+}

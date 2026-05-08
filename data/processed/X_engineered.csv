@@ -1,0 +1,501 @@
+Age,Gender,Year_of_Study,Sleep_Duration,Meal_Regularity,Screen_Time,Physical_Activity,Social_Interaction,Help_Seeking,Preferred_Support,sleep_screen_interaction,activity_social_interaction,poor_sleep_flag,high_screen_flag,sleep_ordinal,physical_ordinal
+24,Female,3rd Year,4 to 6 hours,No,4 to 6 hours,Never,Daily,Yes,Talking to someone,4 to 6 hours_4 to 6 hours,Never_Daily,1,1,-1.0,0
+21,Female,2nd Year,4 to 6 hours,Yes,More than 6 hours,3 to 5 times,Rarely or never,No,Talking to someone,4 to 6 hours_More than 6 hours,3 to 5 times_Rarely or never,1,1,-1.0,2
+22,Male,1st Year,6 to 8 hours,Yes,Less than 2 hours,3 to 5 times,Once a week,No,Journaling,6 to 8 hours_Less than 2 hours,3 to 5 times_Once a week,0,0,-1.0,2
+24,Female,2nd Year,6 to 8 hours,No,4 to 6 hours,3 to 5 times,Once a week,Yes,Motivational text,6 to 8 hours_4 to 6 hours,3 to 5 times_Once a week,0,1,-1.0,2
+20,Female,2nd Year,More than 8 hours,No,4 to 6 hours,More than 5 times,2 to 3 times a week,No,Motivational text,More than 8 hours_4 to 6 hours,More than 5 times_2 to 3 times a week,0,1,-1.0,3
+25,Male,2nd Year,4 to 6 hours,Yes,2 to 4 hours,1 to 2 times,Rarely or never,No,Motivational text,4 to 6 hours_2 to 4 hours,1 to 2 times_Rarely or never,1,0,-1.0,1
+22,Prefer not to say,3rd Year,4 to 6 hours,Yes,2 to 4 hours,More than 5 times,2 to 3 times a week,No,Talking to someone,4 to 6 hours_2 to 4 hours,More than 5 times_2 to 3 times a week,1,0,-1.0,3
+22,Female,3rd Year,6 to 8 hours,Yes,2 to 4 hours,3 to 5 times,Once a week,No,Journaling,6 to 8 hours_2 to 4 hours,3 to 5 times_Once a week,0,0,-1.0,2
+24,Prefer not to say,3rd Year,6 to 8 hours,No,2 to 4 hours,3 to 5 times,2 to 3 times a week,No,Motivational text,6 to 8 hours_2 to 4 hours,3 to 5 times_2 to 3 times a week,0,0,-1.0,2
+19,Female,4th Year,More than 8 hours,No,2 to 4 hours,3 to 5 times,Once a week,No,Short videos,More than 8 hours_2 to 4 hours,3 to 5 times_Once a week,0,0,-1.0,2
+20,Female,4th Year,6 to 8 hours,Yes,2 to 4 hours,3 to 5 times,Daily,No,Talking to someone,6 to 8 hours_2 to 4 hours,3 to 5 times_Daily,0,0,-1.0,2
+24,Male,3rd Year,4 to 6 hours,Yes,2 to 4 hours,3 to 5 times,Rarely or never,Yes,Short videos,4 to 6 hours_2 to 4 hours,3 to 5 times_Rarely or never,1,0,-1.0,2
+20,Prefer not to say,4th Year,4 to 6 hours,No,2 to 4 hours,Never,Once a week,No,Short videos,4 to 6 hours_2 to 4 hours,Never_Once a week,1,0,-1.0,0
+20,Female,1st Year,4 to 6 hours,No,2 to 4 hours,Never,Rarely or never,Yes,Talking to someone,4 to 6 hours_2 to 4 hours,Never_Rarely or never,1,0,-1.0,0
+25,Male,1st Year,6 to 8 hours,Yes,4 to 6 hours,1 to 2 times,2 to 3 times a week,No,Motivational text,6 to 8 hours_4 to 6 hours,1 to 2 times_2 to 3 times a week,0,1,-1.0,1
+22,Male,1st Year,6 to 8 hours,Yes,2 to 4 hours,3 to 5 times,Daily,No,Journaling,6 to 8 hours_2 to 4 hours,3 to 5 times_Daily,0,0,-1.0,2
+21,Male,3rd Year,6 to 8 hours,Yes,More than 6 hours,Never,Rarely or never,Yes,Talking to someone,6 to 8 hours_More than 6 hours,Never_Rarely or never,0,1,-1.0,0
+25,Female,4th Year,4 to 6 hours,No,4 to 6 hours,1 to 2 times,Rarely or never,Yes,Motivational text,4 to 6 hours_4 to 6 hours,1 to 2 times_Rarely or never,1,1,-1.0,1
+25,Prefer not to say,1st Year,6 to 8 hours,Yes,Less than 2 hours,3 to 5 times,2 to 3 times a week,No,Short videos,6 to 8 hours_Less than 2 hours,3 to 5 times_2 to 3 times a week,0,0,-1.0,2
+20,Male,4th Year,4 to 6 hours,No,More than 6 hours,3 to 5 times,Rarely or never,No,Short videos,4 to 6 hours_More than 6 hours,3 to 5 times_Rarely or never,1,1,-1.0,2
+23,Female,1st Year,4 to 6 hours,Yes,More than 6 hours,1 to 2 times,Once a week,No,Motivational text,4 to 6 hours_More than 6 hours,1 to 2 times_Once a week,1,1,-1.0,1
+22,Male,4th Year,4 to 6 hours,No,More than 6 hours,1 to 2 times,Rarely or never,Yes,Talking to someone,4 to 6 hours_More than 6 hours,1 to 2 times_Rarely or never,1,1,-1.0,1
+19,Prefer not to say,2nd Year,6 to 8 hours,Yes,More than 6 hours,1 to 2 times,2 to 3 times a week,No,Short videos,6 to 8 hours_More than 6 hours,1 to 2 times_2 to 3 times a week,0,1,-1.0,1
+25,Female,1st Year,Less than 4 hours,No,Less than 2 hours,Never,Daily,No,Short videos,Less than 4 hours_Less than 2 hours,Never_Daily,1,0,-1.0,0
+21,Female,2nd Year,6 to 8 hours,Yes,More than 6 hours,3 to 5 times,Daily,Yes,Journaling,6 to 8 hours_More than 6 hours,3 to 5 times_Daily,0,1,-1.0,2
+23,Female,2nd Year,Less than 4 hours,Yes,4 to 6 hours,Never,2 to 3 times a week,No,Motivational text,Less than 4 hours_4 to 6 hours,Never_2 to 3 times a week,1,1,-1.0,0
+23,Male,2nd Year,Less than 4 hours,No,More than 6 hours,3 to 5 times,2 to 3 times a week,Yes,Short videos,Less than 4 hours_More than 6 hours,3 to 5 times_2 to 3 times a week,1,1,-1.0,2
+19,Male,2nd Year,6 to 8 hours,Yes,More than 6 hours,1 to 2 times,2 to 3 times a week,No,Journaling,6 to 8 hours_More than 6 hours,1 to 2 times_2 to 3 times a week,0,1,-1.0,1
+25,Male,4th Year,6 to 8 hours,No,More than 6 hours,More than 5 times,Daily,No,Journaling,6 to 8 hours_More than 6 hours,More than 5 times_Daily,0,1,-1.0,3
+21,Female,3rd Year,Less than 4 hours,Yes,Less than 2 hours,Never,Once a week,Yes,Talking to someone,Less than 4 hours_Less than 2 hours,Never_Once a week,1,0,-1.0,0
+22,Female,2nd Year,6 to 8 hours,Yes,Less than 2 hours,More than 5 times,Daily,No,Talking to someone,6 to 8 hours_Less than 2 hours,More than 5 times_Daily,0,0,-1.0,3
+18,Prefer not to say,3rd Year,More than 8 hours,Yes,2 to 4 hours,3 to 5 times,Once a week,No,Motivational text,More than 8 hours_2 to 4 hours,3 to 5 times_Once a week,0,0,-1.0,2
+21,Prefer not to say,3rd Year,4 to 6 hours,No,More than 6 hours,1 to 2 times,2 to 3 times a week,Yes,Talking to someone,4 to 6 hours_More than 6 hours,1 to 2 times_2 to 3 times a week,1,1,-1.0,1
+19,Female,2nd Year,6 to 8 hours,No,More than 6 hours,1 to 2 times,Rarely or never,Yes,Talking to someone,6 to 8 hours_More than 6 hours,1 to 2 times_Rarely or never,0,1,-1.0,1
+23,Female,2nd Year,6 to 8 hours,Yes,4 to 6 hours,1 to 2 times,Rarely or never,Yes,Motivational text,6 to 8 hours_4 to 6 hours,1 to 2 times_Rarely or never,0,1,-1.0,1
+22,Prefer not to say,1st Year,Less than 4 hours,No,More than 6 hours,Never,Rarely or never,Yes,Short videos,Less than 4 hours_More than 6 hours,Never_Rarely or never,1,1,-1.0,0
+21,Female,1st Year,Less than 4 hours,Yes,2 to 4 hours,3 to 5 times,Once a week,Yes,Short videos,Less than 4 hours_2 to 4 hours,3 to 5 times_Once a week,1,0,-1.0,2
+18,Male,3rd Year,Less than 4 hours,No,4 to 6 hours,Never,Rarely or never,Yes,Short videos,Less than 4 hours_4 to 6 hours,Never_Rarely or never,1,1,-1.0,0
+18,Female,1st Year,6 to 8 hours,Yes,Less than 2 hours,3 to 5 times,2 to 3 times a week,No,Motivational text,6 to 8 hours_Less than 2 hours,3 to 5 times_2 to 3 times a week,0,0,-1.0,2
+20,Male,3rd Year,6 to 8 hours,Yes,4 to 6 hours,3 to 5 times,Rarely or never,No,Journaling,6 to 8 hours_4 to 6 hours,3 to 5 times_Rarely or never,0,1,-1.0,2
+20,Prefer not to say,3rd Year,6 to 8 hours,No,4 to 6 hours,1 to 2 times,Daily,No,Journaling,6 to 8 hours_4 to 6 hours,1 to 2 times_Daily,0,1,-1.0,1
+24,Female,1st Year,6 to 8 hours,Yes,2 to 4 hours,More than 5 times,Once a week,Yes,Motivational text,6 to 8 hours_2 to 4 hours,More than 5 times_Once a week,0,0,-1.0,3
+19,Male,3rd Year,6 to 8 hours,No,2 to 4 hours,3 to 5 times,Rarely or never,No,Journaling,6 to 8 hours_2 to 4 hours,3 to 5 times_Rarely or never,0,0,-1.0,2
+25,Female,2nd Year,Less than 4 hours,Yes,2 to 4 hours,Never,2 to 3 times a week,Yes,Talking to someone,Less than 4 hours_2 to 4 hours,Never_2 to 3 times a week,1,0,-1.0,0
+21,Female,4th Year,6 to 8 hours,Yes,Less than 2 hours,More than 5 times,2 to 3 times a week,No,Talking to someone,6 to 8 hours_Less than 2 hours,More than 5 times_2 to 3 times a week,0,0,-1.0,3
+21,Male,2nd Year,Less than 4 hours,Yes,More than 6 hours,3 to 5 times,Once a week,Yes,Journaling,Less than 4 hours_More than 6 hours,3 to 5 times_Once a week,1,1,-1.0,2
+25,Male,4th Year,Less than 4 hours,No,4 to 6 hours,Never,Rarely or never,No,Talking to someone,Less than 4 hours_4 to 6 hours,Never_Rarely or never,1,1,-1.0,0
+24,Female,3rd Year,More than 8 hours,No,2 to 4 hours,More than 5 times,Daily,No,Journaling,More than 8 hours_2 to 4 hours,More than 5 times_Daily,0,0,-1.0,3
+23,Female,1st Year,Less than 4 hours,Yes,2 to 4 hours,More than 5 times,Rarely or never,No,Talking to someone,Less than 4 hours_2 to 4 hours,More than 5 times_Rarely or never,1,0,-1.0,3
+23,Female,3rd Year,6 to 8 hours,Yes,Less than 2 hours,3 to 5 times,2 to 3 times a week,No,Talking to someone,6 to 8 hours_Less than 2 hours,3 to 5 times_2 to 3 times a week,0,0,-1.0,2
+24,Female,4th Year,4 to 6 hours,No,Less than 2 hours,1 to 2 times,Rarely or never,No,Journaling,4 to 6 hours_Less than 2 hours,1 to 2 times_Rarely or never,1,0,-1.0,1
+23,Female,3rd Year,6 to 8 hours,No,Less than 2 hours,Never,Daily,No,Motivational text,6 to 8 hours_Less than 2 hours,Never_Daily,0,0,-1.0,0
+20,Female,4th Year,4 to 6 hours,Yes,Less than 2 hours,1 to 2 times,Daily,No,Motivational text,4 to 6 hours_Less than 2 hours,1 to 2 times_Daily,1,0,-1.0,1
+21,Female,4th Year,More than 8 hours,Yes,4 to 6 hours,More than 5 times,Once a week,No,Talking to someone,More than 8 hours_4 to 6 hours,More than 5 times_Once a week,0,1,-1.0,3
+24,Female,1st Year,More than 8 hours,No,2 to 4 hours,Never,Rarely or never,Yes,Talking to someone,More than 8 hours_2 to 4 hours,Never_Rarely or never,0,0,-1.0,0
+21,Male,1st Year,6 to 8 hours,No,More than 6 hours,Never,Rarely or never,Yes,Short videos,6 to 8 hours_More than 6 hours,Never_Rarely or never,0,1,-1.0,0
+25,Male,3rd Year,4 to 6 hours,No,2 to 4 hours,3 to 5 times,Once a week,Yes,Motivational text,4 to 6 hours_2 to 4 hours,3 to 5 times_Once a week,1,0,-1.0,2
+18,Male,2nd Year,6 to 8 hours,Yes,4 to 6 hours,More than 5 times,2 to 3 times a week,Yes,Journaling,6 to 8 hours_4 to 6 hours,More than 5 times_2 to 3 times a week,0,1,-1.0,3
+20,Female,4th Year,4 to 6 hours,No,4 to 6 hours,Never,Once a week,Yes,Talking to someone,4 to 6 hours_4 to 6 hours,Never_Once a week,1,1,-1.0,0
+22,Female,4th Year,More than 8 hours,No,2 to 4 hours,3 to 5 times,2 to 3 times a week,No,Talking to someone,More than 8 hours_2 to 4 hours,3 to 5 times_2 to 3 times a week,0,0,-1.0,2
+20,Female,2nd Year,6 to 8 hours,Yes,4 to 6 hours,3 to 5 times,2 to 3 times a week,No,Short videos,6 to 8 hours_4 to 6 hours,3 to 5 times_2 to 3 times a week,0,1,-1.0,2
+24,Male,1st Year,Less than 4 hours,Yes,2 to 4 hours,Never,Daily,No,Talking to someone,Less than 4 hours_2 to 4 hours,Never_Daily,1,0,-1.0,0
+22,Male,4th Year,4 to 6 hours,Yes,2 to 4 hours,1 to 2 times,Daily,Yes,Motivational text,4 to 6 hours_2 to 4 hours,1 to 2 times_Daily,1,0,-1.0,1
+18,Male,2nd Year,More than 8 hours,Yes,Less than 2 hours,1 to 2 times,2 to 3 times a week,Yes,Motivational text,More than 8 hours_Less than 2 hours,1 to 2 times_2 to 3 times a week,0,0,-1.0,1
+24,Male,4th Year,6 to 8 hours,No,Less than 2 hours,1 to 2 times,2 to 3 times a week,No,Motivational text,6 to 8 hours_Less than 2 hours,1 to 2 times_2 to 3 times a week,0,0,-1.0,1
+19,Female,2nd Year,6 to 8 hours,No,Less than 2 hours,3 to 5 times,Once a week,Yes,Short videos,6 to 8 hours_Less than 2 hours,3 to 5 times_Once a week,0,0,-1.0,2
+21,Male,3rd Year,Less than 4 hours,No,4 to 6 hours,Never,Daily,Yes,Short videos,Less than 4 hours_4 to 6 hours,Never_Daily,1,1,-1.0,0
+18,Male,1st Year,4 to 6 hours,Yes,More than 6 hours,3 to 5 times,Daily,No,Motivational text,4 to 6 hours_More than 6 hours,3 to 5 times_Daily,1,1,-1.0,2
+21,Prefer not to say,3rd Year,4 to 6 hours,No,4 to 6 hours,3 to 5 times,Rarely or never,Yes,Journaling,4 to 6 hours_4 to 6 hours,3 to 5 times_Rarely or never,1,1,-1.0,2
+23,Male,2nd Year,6 to 8 hours,Yes,2 to 4 hours,1 to 2 times,2 to 3 times a week,No,Journaling,6 to 8 hours_2 to 4 hours,1 to 2 times_2 to 3 times a week,0,0,-1.0,1
+19,Female,3rd Year,Less than 4 hours,No,More than 6 hours,Never,Rarely or never,Yes,Talking to someone,Less than 4 hours_More than 6 hours,Never_Rarely or never,1,1,-1.0,0
+19,Female,1st Year,6 to 8 hours,No,More than 6 hours,Never,Once a week,Yes,Short videos,6 to 8 hours_More than 6 hours,Never_Once a week,0,1,-1.0,0
+18,Male,3rd Year,4 to 6 hours,Yes,4 to 6 hours,1 to 2 times,2 to 3 times a week,Yes,Talking to someone,4 to 6 hours_4 to 6 hours,1 to 2 times_2 to 3 times a week,1,1,-1.0,1
+19,Female,4th Year,More than 8 hours,No,4 to 6 hours,3 to 5 times,2 to 3 times a week,No,Journaling,More than 8 hours_4 to 6 hours,3 to 5 times_2 to 3 times a week,0,1,-1.0,2
+22,Female,1st Year,4 to 6 hours,No,4 to 6 hours,Never,Once a week,Yes,Motivational text,4 to 6 hours_4 to 6 hours,Never_Once a week,1,1,-1.0,0
+19,Prefer not to say,1st Year,Less than 4 hours,Yes,More than 6 hours,1 to 2 times,Rarely or never,Yes,Motivational text,Less than 4 hours_More than 6 hours,1 to 2 times_Rarely or never,1,1,-1.0,1
+21,Male,1st Year,6 to 8 hours,Yes,More than 6 hours,Never,2 to 3 times a week,No,Talking to someone,6 to 8 hours_More than 6 hours,Never_2 to 3 times a week,0,1,-1.0,0
+21,Prefer not to say,3rd Year,Less than 4 hours,No,Less than 2 hours,1 to 2 times,Rarely or never,No,Short videos,Less than 4 hours_Less than 2 hours,1 to 2 times_Rarely or never,1,0,-1.0,1
+24,Female,3rd Year,6 to 8 hours,Yes,More than 6 hours,3 to 5 times,2 to 3 times a week,No,Short videos,6 to 8 hours_More than 6 hours,3 to 5 times_2 to 3 times a week,0,1,-1.0,2
+21,Male,3rd Year,6 to 8 hours,No,4 to 6 hours,Never,2 to 3 times a week,No,Talking to someone,6 to 8 hours_4 to 6 hours,Never_2 to 3 times a week,0,1,-1.0,0
+24,Female,1st Year,4 to 6 hours,No,4 to 6 hours,Never,Once a week,Yes,Journaling,4 to 6 hours_4 to 6 hours,Never_Once a week,1,1,-1.0,0
+21,Prefer not to say,2nd Year,4 to 6 hours,Yes,More than 6 hours,1 to 2 times,Once a week,Yes,Motivational text,4 to 6 hours_More than 6 hours,1 to 2 times_Once a week,1,1,-1.0,1
+22,Female,3rd Year,4 to 6 hours,No,2 to 4 hours,1 to 2 times,Rarely or never,No,Journaling,4 to 6 hours_2 to 4 hours,1 to 2 times_Rarely or never,1,0,-1.0,1
+25,Male,2nd Year,Less than 4 hours,Yes,Less than 2 hours,Never,2 to 3 times a week,No,Motivational text,Less than 4 hours_Less than 2 hours,Never_2 to 3 times a week,1,0,-1.0,0
+24,Female,4th Year,4 to 6 hours,No,4 to 6 hours,1 to 2 times,Once a week,Yes,Motivational text,4 to 6 hours_4 to 6 hours,1 to 2 times_Once a week,1,1,-1.0,1
+20,Male,1st Year,4 to 6 hours,Yes,4 to 6 hours,1 to 2 times,Once a week,Yes,Short videos,4 to 6 hours_4 to 6 hours,1 to 2 times_Once a week,1,1,-1.0,1
+23,Male,3rd Year,6 to 8 hours,No,More than 6 hours,1 to 2 times,2 to 3 times a week,No,Journaling,6 to 8 hours_More than 6 hours,1 to 2 times_2 to 3 times a week,0,1,-1.0,1
+18,Male,2nd Year,6 to 8 hours,No,More than 6 hours,3 to 5 times,Daily,No,Talking to someone,6 to 8 hours_More than 6 hours,3 to 5 times_Daily,0,1,-1.0,2
+21,Male,2nd Year,6 to 8 hours,Yes,2 to 4 hours,More than 5 times,Rarely or never,No,Motivational text,6 to 8 hours_2 to 4 hours,More than 5 times_Rarely or never,0,0,-1.0,3
+19,Male,3rd Year,4 to 6 hours,No,More than 6 hours,1 to 2 times,Rarely or never,Yes,Journaling,4 to 6 hours_More than 6 hours,1 to 2 times_Rarely or never,1,1,-1.0,1
+25,Male,3rd Year,Less than 4 hours,Yes,More than 6 hours,Never,Once a week,Yes,Talking to someone,Less than 4 hours_More than 6 hours,Never_Once a week,1,1,-1.0,0
+21,Female,4th Year,4 to 6 hours,No,2 to 4 hours,Never,2 to 3 times a week,No,Talking to someone,4 to 6 hours_2 to 4 hours,Never_2 to 3 times a week,1,0,-1.0,0
+19,Male,1st Year,4 to 6 hours,Yes,More than 6 hours,1 to 2 times,Once a week,No,Journaling,4 to 6 hours_More than 6 hours,1 to 2 times_Once a week,1,1,-1.0,1
+23,Male,1st Year,4 to 6 hours,No,2 to 4 hours,Never,2 to 3 times a week,No,Short videos,4 to 6 hours_2 to 4 hours,Never_2 to 3 times a week,1,0,-1.0,0
+23,Female,3rd Year,Less than 4 hours,Yes,More than 6 hours,More than 5 times,Once a week,Yes,Motivational text,Less than 4 hours_More than 6 hours,More than 5 times_Once a week,1,1,-1.0,3
+23,Female,3rd Year,4 to 6 hours,No,Less than 2 hours,1 to 2 times,2 to 3 times a week,Yes,Motivational text,4 to 6 hours_Less than 2 hours,1 to 2 times_2 to 3 times a week,1,0,-1.0,1
+19,Female,2nd Year,6 to 8 hours,Yes,Less than 2 hours,1 to 2 times,2 to 3 times a week,No,Short videos,6 to 8 hours_Less than 2 hours,1 to 2 times_2 to 3 times a week,0,0,-1.0,1
+21,Male,1st Year,More than 8 hours,No,More than 6 hours,Never,Rarely or never,Yes,Journaling,More than 8 hours_More than 6 hours,Never_Rarely or never,0,1,-1.0,0
+23,Male,1st Year,More than 8 hours,Yes,4 to 6 hours,Never,2 to 3 times a week,Yes,Short videos,More than 8 hours_4 to 6 hours,Never_2 to 3 times a week,0,1,-1.0,0
+22,Male,4th Year,Less than 4 hours,No,2 to 4 hours,Never,Rarely or never,No,Talking to someone,Less than 4 hours_2 to 4 hours,Never_Rarely or never,1,0,-1.0,0
+24,Male,1st Year,6 to 8 hours,No,2 to 4 hours,1 to 2 times,Rarely or never,Yes,Journaling,6 to 8 hours_2 to 4 hours,1 to 2 times_Rarely or never,0,0,-1.0,1
+19,Male,2nd Year,6 to 8 hours,Yes,Less than 2 hours,More than 5 times,2 to 3 times a week,Yes,Short videos,6 to 8 hours_Less than 2 hours,More than 5 times_2 to 3 times a week,0,0,-1.0,3
+19,Male,1st Year,6 to 8 hours,No,More than 6 hours,Never,Rarely or never,Yes,Talking to someone,6 to 8 hours_More than 6 hours,Never_Rarely or never,0,1,-1.0,0
+21,Male,2nd Year,Less than 4 hours,Yes,2 to 4 hours,1 to 2 times,Rarely or never,Yes,Talking to someone,Less than 4 hours_2 to 4 hours,1 to 2 times_Rarely or never,1,0,-1.0,1
+19,Male,1st Year,6 to 8 hours,No,More than 6 hours,1 to 2 times,Rarely or never,No,Short videos,6 to 8 hours_More than 6 hours,1 to 2 times_Rarely or never,0,1,-1.0,1
+19,Female,3rd Year,6 to 8 hours,Yes,4 to 6 hours,3 to 5 times,Once a week,No,Journaling,6 to 8 hours_4 to 6 hours,3 to 5 times_Once a week,0,1,-1.0,2
+23,Male,1st Year,6 to 8 hours,Yes,Less than 2 hours,More than 5 times,2 to 3 times a week,No,Short videos,6 to 8 hours_Less than 2 hours,More than 5 times_2 to 3 times a week,0,0,-1.0,3
+21,Male,4th Year,4 to 6 hours,Yes,Less than 2 hours,3 to 5 times,Daily,No,Talking to someone,4 to 6 hours_Less than 2 hours,3 to 5 times_Daily,1,0,-1.0,2
+23,Female,1st Year,Less than 4 hours,No,Less than 2 hours,More than 5 times,Once a week,No,Short videos,Less than 4 hours_Less than 2 hours,More than 5 times_Once a week,1,0,-1.0,3
+24,Female,3rd Year,4 to 6 hours,Yes,2 to 4 hours,3 to 5 times,Daily,No,Journaling,4 to 6 hours_2 to 4 hours,3 to 5 times_Daily,1,0,-1.0,2
+25,Male,4th Year,Less than 4 hours,No,4 to 6 hours,3 to 5 times,Rarely or never,Yes,Journaling,Less than 4 hours_4 to 6 hours,3 to 5 times_Rarely or never,1,1,-1.0,2
+24,Female,3rd Year,4 to 6 hours,Yes,2 to 4 hours,1 to 2 times,Rarely or never,No,Short videos,4 to 6 hours_2 to 4 hours,1 to 2 times_Rarely or never,1,0,-1.0,1
+25,Female,3rd Year,More than 8 hours,Yes,Less than 2 hours,3 to 5 times,2 to 3 times a week,No,Journaling,More than 8 hours_Less than 2 hours,3 to 5 times_2 to 3 times a week,0,0,-1.0,2
+23,Male,2nd Year,4 to 6 hours,No,4 to 6 hours,1 to 2 times,Daily,No,Motivational text,4 to 6 hours_4 to 6 hours,1 to 2 times_Daily,1,1,-1.0,1
+24,Female,2nd Year,6 to 8 hours,No,4 to 6 hours,Never,Daily,Yes,Short videos,6 to 8 hours_4 to 6 hours,Never_Daily,0,1,-1.0,0
+21,Prefer not to say,3rd Year,6 to 8 hours,Yes,More than 6 hours,3 to 5 times,Daily,Yes,Short videos,6 to 8 hours_More than 6 hours,3 to 5 times_Daily,0,1,-1.0,2
+18,Male,4th Year,4 to 6 hours,No,More than 6 hours,Never,Rarely or never,Yes,Journaling,4 to 6 hours_More than 6 hours,Never_Rarely or never,1,1,-1.0,0
+23,Male,3rd Year,Less than 4 hours,No,4 to 6 hours,1 to 2 times,Rarely or never,Yes,Journaling,Less than 4 hours_4 to 6 hours,1 to 2 times_Rarely or never,1,1,-1.0,1
+25,Female,3rd Year,6 to 8 hours,Yes,More than 6 hours,More than 5 times,Rarely or never,Yes,Journaling,6 to 8 hours_More than 6 hours,More than 5 times_Rarely or never,0,1,-1.0,3
+22,Female,3rd Year,4 to 6 hours,Yes,4 to 6 hours,1 to 2 times,Daily,Yes,Motivational text,4 to 6 hours_4 to 6 hours,1 to 2 times_Daily,1,1,-1.0,1
+25,Male,2nd Year,4 to 6 hours,No,More than 6 hours,3 to 5 times,Once a week,Yes,Journaling,4 to 6 hours_More than 6 hours,3 to 5 times_Once a week,1,1,-1.0,2
+22,Male,1st Year,6 to 8 hours,Yes,4 to 6 hours,More than 5 times,2 to 3 times a week,No,Short videos,6 to 8 hours_4 to 6 hours,More than 5 times_2 to 3 times a week,0,1,-1.0,3
+19,Male,3rd Year,Less than 4 hours,Yes,Less than 2 hours,1 to 2 times,Once a week,No,Motivational text,Less than 4 hours_Less than 2 hours,1 to 2 times_Once a week,1,0,-1.0,1
+24,Female,4th Year,6 to 8 hours,Yes,2 to 4 hours,More than 5 times,Rarely or never,No,Motivational text,6 to 8 hours_2 to 4 hours,More than 5 times_Rarely or never,0,0,-1.0,3
+22,Female,1st Year,4 to 6 hours,Yes,2 to 4 hours,Never,Once a week,Yes,Talking to someone,4 to 6 hours_2 to 4 hours,Never_Once a week,1,0,-1.0,0
+25,Male,3rd Year,Less than 4 hours,No,More than 6 hours,3 to 5 times,Once a week,Yes,Motivational text,Less than 4 hours_More than 6 hours,3 to 5 times_Once a week,1,1,-1.0,2
+19,Female,1st Year,More than 8 hours,No,More than 6 hours,Never,Daily,Yes,Journaling,More than 8 hours_More than 6 hours,Never_Daily,0,1,-1.0,0
+18,Female,3rd Year,6 to 8 hours,No,More than 6 hours,3 to 5 times,2 to 3 times a week,No,Journaling,6 to 8 hours_More than 6 hours,3 to 5 times_2 to 3 times a week,0,1,-1.0,2
+21,Male,1st Year,6 to 8 hours,No,More than 6 hours,1 to 2 times,Once a week,No,Journaling,6 to 8 hours_More than 6 hours,1 to 2 times_Once a week,0,1,-1.0,1
+21,Male,2nd Year,4 to 6 hours,No,2 to 4 hours,1 to 2 times,Daily,No,Talking to someone,4 to 6 hours_2 to 4 hours,1 to 2 times_Daily,1,0,-1.0,1
+21,Female,4th Year,4 to 6 hours,No,4 to 6 hours,Never,2 to 3 times a week,No,Short videos,4 to 6 hours_4 to 6 hours,Never_2 to 3 times a week,1,1,-1.0,0
+22,Female,2nd Year,6 to 8 hours,No,Less than 2 hours,3 to 5 times,2 to 3 times a week,No,Journaling,6 to 8 hours_Less than 2 hours,3 to 5 times_2 to 3 times a week,0,0,-1.0,2
+18,Female,3rd Year,4 to 6 hours,Yes,Less than 2 hours,3 to 5 times,2 to 3 times a week,No,Motivational text,4 to 6 hours_Less than 2 hours,3 to 5 times_2 to 3 times a week,1,0,-1.0,2
+22,Female,4th Year,6 to 8 hours,No,More than 6 hours,3 to 5 times,Daily,No,Motivational text,6 to 8 hours_More than 6 hours,3 to 5 times_Daily,0,1,-1.0,2
+24,Male,4th Year,6 to 8 hours,Yes,2 to 4 hours,More than 5 times,2 to 3 times a week,No,Short videos,6 to 8 hours_2 to 4 hours,More than 5 times_2 to 3 times a week,0,0,-1.0,3
+22,Male,1st Year,4 to 6 hours,Yes,More than 6 hours,1 to 2 times,Daily,Yes,Journaling,4 to 6 hours_More than 6 hours,1 to 2 times_Daily,1,1,-1.0,1
+18,Female,2nd Year,4 to 6 hours,No,Less than 2 hours,Never,Rarely or never,No,Short videos,4 to 6 hours_Less than 2 hours,Never_Rarely or never,1,0,-1.0,0
+18,Male,1st Year,Less than 4 hours,No,4 to 6 hours,3 to 5 times,Daily,Yes,Talking to someone,Less than 4 hours_4 to 6 hours,3 to 5 times_Daily,1,1,-1.0,2
+24,Male,4th Year,4 to 6 hours,No,More than 6 hours,1 to 2 times,Rarely or never,Yes,Talking to someone,4 to 6 hours_More than 6 hours,1 to 2 times_Rarely or never,1,1,-1.0,1
+18,Male,4th Year,Less than 4 hours,No,More than 6 hours,3 to 5 times,Rarely or never,No,Short videos,Less than 4 hours_More than 6 hours,3 to 5 times_Rarely or never,1,1,-1.0,2
+25,Male,3rd Year,4 to 6 hours,Yes,Less than 2 hours,1 to 2 times,2 to 3 times a week,No,Talking to someone,4 to 6 hours_Less than 2 hours,1 to 2 times_2 to 3 times a week,1,0,-1.0,1
+18,Male,4th Year,6 to 8 hours,Yes,4 to 6 hours,More than 5 times,2 to 3 times a week,No,Motivational text,6 to 8 hours_4 to 6 hours,More than 5 times_2 to 3 times a week,0,1,-1.0,3
+21,Male,3rd Year,4 to 6 hours,No,4 to 6 hours,3 to 5 times,Once a week,Yes,Talking to someone,4 to 6 hours_4 to 6 hours,3 to 5 times_Once a week,1,1,-1.0,2
+25,Male,3rd Year,More than 8 hours,Yes,2 to 4 hours,1 to 2 times,Once a week,Yes,Motivational text,More than 8 hours_2 to 4 hours,1 to 2 times_Once a week,0,0,-1.0,1
+25,Male,1st Year,6 to 8 hours,No,4 to 6 hours,1 to 2 times,Once a week,Yes,Journaling,6 to 8 hours_4 to 6 hours,1 to 2 times_Once a week,0,1,-1.0,1
+24,Female,4th Year,Less than 4 hours,No,4 to 6 hours,1 to 2 times,Once a week,Yes,Short videos,Less than 4 hours_4 to 6 hours,1 to 2 times_Once a week,1,1,-1.0,1
+20,Female,1st Year,4 to 6 hours,No,Less than 2 hours,Never,2 to 3 times a week,No,Motivational text,4 to 6 hours_Less than 2 hours,Never_2 to 3 times a week,1,0,-1.0,0
+20,Female,4th Year,6 to 8 hours,No,More than 6 hours,3 to 5 times,Daily,No,Talking to someone,6 to 8 hours_More than 6 hours,3 to 5 times_Daily,0,1,-1.0,2
+18,Female,4th Year,6 to 8 hours,Yes,4 to 6 hours,3 to 5 times,Daily,No,Short videos,6 to 8 hours_4 to 6 hours,3 to 5 times_Daily,0,1,-1.0,2
+25,Female,3rd Year,4 to 6 hours,No,More than 6 hours,1 to 2 times,Once a week,Yes,Journaling,4 to 6 hours_More than 6 hours,1 to 2 times_Once a week,1,1,-1.0,1
+20,Male,1st Year,6 to 8 hours,No,Less than 2 hours,1 to 2 times,Rarely or never,Yes,Motivational text,6 to 8 hours_Less than 2 hours,1 to 2 times_Rarely or never,0,0,-1.0,1
+20,Female,2nd Year,4 to 6 hours,No,4 to 6 hours,1 to 2 times,Daily,Yes,Talking to someone,4 to 6 hours_4 to 6 hours,1 to 2 times_Daily,1,1,-1.0,1
+18,Female,2nd Year,6 to 8 hours,No,2 to 4 hours,More than 5 times,Rarely or never,No,Journaling,6 to 8 hours_2 to 4 hours,More than 5 times_Rarely or never,0,0,-1.0,3
+20,Female,2nd Year,6 to 8 hours,Yes,2 to 4 hours,More than 5 times,Rarely or never,No,Short videos,6 to 8 hours_2 to 4 hours,More than 5 times_Rarely or never,0,0,-1.0,3
+22,Male,1st Year,4 to 6 hours,No,2 to 4 hours,1 to 2 times,Once a week,No,Motivational text,4 to 6 hours_2 to 4 hours,1 to 2 times_Once a week,1,0,-1.0,1
+19,Male,4th Year,More than 8 hours,Yes,4 to 6 hours,1 to 2 times,2 to 3 times a week,No,Motivational text,More than 8 hours_4 to 6 hours,1 to 2 times_2 to 3 times a week,0,1,-1.0,1
+24,Male,3rd Year,6 to 8 hours,Yes,Less than 2 hours,1 to 2 times,2 to 3 times a week,No,Motivational text,6 to 8 hours_Less than 2 hours,1 to 2 times_2 to 3 times a week,0,0,-1.0,1
+19,Male,2nd Year,4 to 6 hours,Yes,2 to 4 hours,3 to 5 times,Once a week,Yes,Motivational text,4 to 6 hours_2 to 4 hours,3 to 5 times_Once a week,1,0,-1.0,2
+18,Female,2nd Year,6 to 8 hours,Yes,2 to 4 hours,3 to 5 times,2 to 3 times a week,No,Talking to someone,6 to 8 hours_2 to 4 hours,3 to 5 times_2 to 3 times a week,0,0,-1.0,2
+21,Female,2nd Year,Less than 4 hours,No,2 to 4 hours,1 to 2 times,2 to 3 times a week,Yes,Talking to someone,Less than 4 hours_2 to 4 hours,1 to 2 times_2 to 3 times a week,1,0,-1.0,1
+24,Male,3rd Year,6 to 8 hours,Yes,More than 6 hours,3 to 5 times,Once a week,Yes,Motivational text,6 to 8 hours_More than 6 hours,3 to 5 times_Once a week,0,1,-1.0,2
+18,Prefer not to say,3rd Year,Less than 4 hours,Yes,More than 6 hours,Never,Rarely or never,Yes,Talking to someone,Less than 4 hours_More than 6 hours,Never_Rarely or never,1,1,-1.0,0
+25,Female,4th Year,6 to 8 hours,Yes,Less than 2 hours,Never,Once a week,No,Short videos,6 to 8 hours_Less than 2 hours,Never_Once a week,0,0,-1.0,0
+21,Male,2nd Year,6 to 8 hours,Yes,More than 6 hours,1 to 2 times,2 to 3 times a week,No,Journaling,6 to 8 hours_More than 6 hours,1 to 2 times_2 to 3 times a week,0,1,-1.0,1
+19,Male,4th Year,4 to 6 hours,No,4 to 6 hours,3 to 5 times,Rarely or never,No,Journaling,4 to 6 hours_4 to 6 hours,3 to 5 times_Rarely or never,1,1,-1.0,2
+18,Male,4th Year,Less than 4 hours,No,4 to 6 hours,Never,Rarely or never,Yes,Talking to someone,Less than 4 hours_4 to 6 hours,Never_Rarely or never,1,1,-1.0,0
+25,Male,1st Year,6 to 8 hours,No,4 to 6 hours,Never,Once a week,No,Motivational text,6 to 8 hours_4 to 6 hours,Never_Once a week,0,1,-1.0,0
+24,Male,4th Year,Less than 4 hours,No,More than 6 hours,Never,2 to 3 times a week,Yes,Talking to someone,Less than 4 hours_More than 6 hours,Never_2 to 3 times a week,1,1,-1.0,0
+24,Male,1st Year,More than 8 hours,Yes,4 to 6 hours,More than 5 times,2 to 3 times a week,No,Motivational text,More than 8 hours_4 to 6 hours,More than 5 times_2 to 3 times a week,0,1,-1.0,3
+23,Male,4th Year,4 to 6 hours,Yes,More than 6 hours,3 to 5 times,2 to 3 times a week,Yes,Motivational text,4 to 6 hours_More than 6 hours,3 to 5 times_2 to 3 times a week,1,1,-1.0,2
+25,Male,2nd Year,Less than 4 hours,No,4 to 6 hours,Never,Once a week,Yes,Talking to someone,Less than 4 hours_4 to 6 hours,Never_Once a week,1,1,-1.0,0
+22,Female,4th Year,4 to 6 hours,No,More than 6 hours,Never,Once a week,Yes,Talking to someone,4 to 6 hours_More than 6 hours,Never_Once a week,1,1,-1.0,0
+20,Male,4th Year,6 to 8 hours,Yes,2 to 4 hours,3 to 5 times,Daily,No,Journaling,6 to 8 hours_2 to 4 hours,3 to 5 times_Daily,0,0,-1.0,2
+21,Female,4th Year,6 to 8 hours,Yes,2 to 4 hours,More than 5 times,2 to 3 times a week,No,Talking to someone,6 to 8 hours_2 to 4 hours,More than 5 times_2 to 3 times a week,0,0,-1.0,3
+25,Male,4th Year,6 to 8 hours,Yes,Less than 2 hours,3 to 5 times,Daily,No,Journaling,6 to 8 hours_Less than 2 hours,3 to 5 times_Daily,0,0,-1.0,2
+23,Prefer not to say,2nd Year,Less than 4 hours,No,More than 6 hours,1 to 2 times,2 to 3 times a week,No,Talking to someone,Less than 4 hours_More than 6 hours,1 to 2 times_2 to 3 times a week,1,1,-1.0,1
+20,Male,1st Year,More than 8 hours,Yes,More than 6 hours,1 to 2 times,Rarely or never,Yes,Motivational text,More than 8 hours_More than 6 hours,1 to 2 times_Rarely or never,0,1,-1.0,1
+20,Male,2nd Year,6 to 8 hours,Yes,Less than 2 hours,3 to 5 times,2 to 3 times a week,No,Motivational text,6 to 8 hours_Less than 2 hours,3 to 5 times_2 to 3 times a week,0,0,-1.0,2
+18,Prefer not to say,1st Year,4 to 6 hours,Yes,2 to 4 hours,3 to 5 times,2 to 3 times a week,No,Motivational text,4 to 6 hours_2 to 4 hours,3 to 5 times_2 to 3 times a week,1,0,-1.0,2
+20,Female,3rd Year,Less than 4 hours,No,4 to 6 hours,3 to 5 times,Once a week,Yes,Talking to someone,Less than 4 hours_4 to 6 hours,3 to 5 times_Once a week,1,1,-1.0,2
+22,Female,2nd Year,6 to 8 hours,No,4 to 6 hours,1 to 2 times,Rarely or never,Yes,Talking to someone,6 to 8 hours_4 to 6 hours,1 to 2 times_Rarely or never,0,1,-1.0,1
+24,Male,4th Year,More than 8 hours,Yes,4 to 6 hours,More than 5 times,Once a week,No,Motivational text,More than 8 hours_4 to 6 hours,More than 5 times_Once a week,0,1,-1.0,3
+23,Male,3rd Year,6 to 8 hours,No,Less than 2 hours,3 to 5 times,Daily,No,Short videos,6 to 8 hours_Less than 2 hours,3 to 5 times_Daily,0,0,-1.0,2
+20,Female,4th Year,6 to 8 hours,No,2 to 4 hours,1 to 2 times,Daily,Yes,Talking to someone,6 to 8 hours_2 to 4 hours,1 to 2 times_Daily,0,0,-1.0,1
+18,Prefer not to say,1st Year,4 to 6 hours,Yes,2 to 4 hours,Never,Rarely or never,No,Short videos,4 to 6 hours_2 to 4 hours,Never_Rarely or never,1,0,-1.0,0
+22,Female,4th Year,More than 8 hours,Yes,2 to 4 hours,3 to 5 times,2 to 3 times a week,No,Short videos,More than 8 hours_2 to 4 hours,3 to 5 times_2 to 3 times a week,0,0,-1.0,2
+19,Female,4th Year,More than 8 hours,Yes,Less than 2 hours,3 to 5 times,2 to 3 times a week,No,Talking to someone,More than 8 hours_Less than 2 hours,3 to 5 times_2 to 3 times a week,0,0,-1.0,2
+24,Male,2nd Year,6 to 8 hours,No,2 to 4 hours,More than 5 times,Once a week,No,Motivational text,6 to 8 hours_2 to 4 hours,More than 5 times_Once a week,0,0,-1.0,3
+24,Female,3rd Year,6 to 8 hours,Yes,Less than 2 hours,More than 5 times,2 to 3 times a week,No,Journaling,6 to 8 hours_Less than 2 hours,More than 5 times_2 to 3 times a week,0,0,-1.0,3
+23,Male,4th Year,6 to 8 hours,Yes,2 to 4 hours,More than 5 times,Once a week,Yes,Talking to someone,6 to 8 hours_2 to 4 hours,More than 5 times_Once a week,0,0,-1.0,3
+24,Male,1st Year,6 to 8 hours,Yes,2 to 4 hours,1 to 2 times,Daily,Yes,Short videos,6 to 8 hours_2 to 4 hours,1 to 2 times_Daily,0,0,-1.0,1
+20,Male,3rd Year,6 to 8 hours,Yes,4 to 6 hours,1 to 2 times,2 to 3 times a week,No,Short videos,6 to 8 hours_4 to 6 hours,1 to 2 times_2 to 3 times a week,0,1,-1.0,1
+18,Female,2nd Year,4 to 6 hours,No,4 to 6 hours,1 to 2 times,Once a week,Yes,Journaling,4 to 6 hours_4 to 6 hours,1 to 2 times_Once a week,1,1,-1.0,1
+24,Male,1st Year,4 to 6 hours,No,4 to 6 hours,Never,Rarely or never,Yes,Talking to someone,4 to 6 hours_4 to 6 hours,Never_Rarely or never,1,1,-1.0,0
+24,Male,2nd Year,6 to 8 hours,No,2 to 4 hours,Never,2 to 3 times a week,No,Short videos,6 to 8 hours_2 to 4 hours,Never_2 to 3 times a week,0,0,-1.0,0
+19,Female,1st Year,6 to 8 hours,Yes,2 to 4 hours,3 to 5 times,2 to 3 times a week,No,Short videos,6 to 8 hours_2 to 4 hours,3 to 5 times_2 to 3 times a week,0,0,-1.0,2
+19,Male,1st Year,4 to 6 hours,Yes,4 to 6 hours,1 to 2 times,Rarely or never,Yes,Motivational text,4 to 6 hours_4 to 6 hours,1 to 2 times_Rarely or never,1,1,-1.0,1
+21,Female,1st Year,6 to 8 hours,Yes,2 to 4 hours,1 to 2 times,2 to 3 times a week,Yes,Short videos,6 to 8 hours_2 to 4 hours,1 to 2 times_2 to 3 times a week,0,0,-1.0,1
+22,Male,4th Year,Less than 4 hours,Yes,More than 6 hours,More than 5 times,Rarely or never,No,Motivational text,Less than 4 hours_More than 6 hours,More than 5 times_Rarely or never,1,1,-1.0,3
+20,Female,3rd Year,6 to 8 hours,Yes,More than 6 hours,1 to 2 times,2 to 3 times a week,Yes,Motivational text,6 to 8 hours_More than 6 hours,1 to 2 times_2 to 3 times a week,0,1,-1.0,1
+24,Female,4th Year,6 to 8 hours,No,More than 6 hours,1 to 2 times,2 to 3 times a week,Yes,Motivational text,6 to 8 hours_More than 6 hours,1 to 2 times_2 to 3 times a week,0,1,-1.0,1
+25,Male,2nd Year,6 to 8 hours,Yes,Less than 2 hours,1 to 2 times,2 to 3 times a week,No,Motivational text,6 to 8 hours_Less than 2 hours,1 to 2 times_2 to 3 times a week,0,0,-1.0,1
+24,Male,2nd Year,6 to 8 hours,Yes,More than 6 hours,3 to 5 times,Daily,No,Motivational text,6 to 8 hours_More than 6 hours,3 to 5 times_Daily,0,1,-1.0,2
+18,Male,3rd Year,Less than 4 hours,No,Less than 2 hours,Never,Rarely or never,Yes,Motivational text,Less than 4 hours_Less than 2 hours,Never_Rarely or never,1,0,-1.0,0
+21,Male,2nd Year,4 to 6 hours,No,More than 6 hours,1 to 2 times,Rarely or never,Yes,Motivational text,4 to 6 hours_More than 6 hours,1 to 2 times_Rarely or never,1,1,-1.0,1
+22,Prefer not to say,1st Year,Less than 4 hours,No,4 to 6 hours,1 to 2 times,Once a week,Yes,Talking to someone,Less than 4 hours_4 to 6 hours,1 to 2 times_Once a week,1,1,-1.0,1
+25,Male,3rd Year,4 to 6 hours,No,4 to 6 hours,More than 5 times,2 to 3 times a week,No,Short videos,4 to 6 hours_4 to 6 hours,More than 5 times_2 to 3 times a week,1,1,-1.0,3
+21,Female,1st Year,4 to 6 hours,Yes,2 to 4 hours,1 to 2 times,2 to 3 times a week,No,Talking to someone,4 to 6 hours_2 to 4 hours,1 to 2 times_2 to 3 times a week,1,0,-1.0,1
+23,Male,3rd Year,6 to 8 hours,Yes,More than 6 hours,1 to 2 times,Once a week,No,Short videos,6 to 8 hours_More than 6 hours,1 to 2 times_Once a week,0,1,-1.0,1
+22,Female,3rd Year,More than 8 hours,Yes,4 to 6 hours,More than 5 times,2 to 3 times a week,Yes,Short videos,More than 8 hours_4 to 6 hours,More than 5 times_2 to 3 times a week,0,1,-1.0,3
+24,Female,1st Year,4 to 6 hours,Yes,More than 6 hours,Never,Daily,No,Short videos,4 to 6 hours_More than 6 hours,Never_Daily,1,1,-1.0,0
+24,Female,1st Year,4 to 6 hours,Yes,2 to 4 hours,3 to 5 times,Rarely or never,No,Motivational text,4 to 6 hours_2 to 4 hours,3 to 5 times_Rarely or never,1,0,-1.0,2
+22,Female,4th Year,6 to 8 hours,No,2 to 4 hours,Never,2 to 3 times a week,No,Motivational text,6 to 8 hours_2 to 4 hours,Never_2 to 3 times a week,0,0,-1.0,0
+24,Male,2nd Year,6 to 8 hours,Yes,Less than 2 hours,3 to 5 times,2 to 3 times a week,No,Motivational text,6 to 8 hours_Less than 2 hours,3 to 5 times_2 to 3 times a week,0,0,-1.0,2
+20,Male,1st Year,Less than 4 hours,No,More than 6 hours,Never,Daily,Yes,Journaling,Less than 4 hours_More than 6 hours,Never_Daily,1,1,-1.0,0
+22,Prefer not to say,4th Year,Less than 4 hours,No,More than 6 hours,1 to 2 times,Once a week,Yes,Short videos,Less than 4 hours_More than 6 hours,1 to 2 times_Once a week,1,1,-1.0,1
+21,Female,1st Year,6 to 8 hours,Yes,2 to 4 hours,3 to 5 times,2 to 3 times a week,No,Motivational text,6 to 8 hours_2 to 4 hours,3 to 5 times_2 to 3 times a week,0,0,-1.0,2
+22,Prefer not to say,3rd Year,Less than 4 hours,No,2 to 4 hours,Never,Rarely or never,Yes,Talking to someone,Less than 4 hours_2 to 4 hours,Never_Rarely or never,1,0,-1.0,0
+25,Male,4th Year,4 to 6 hours,Yes,2 to 4 hours,3 to 5 times,Rarely or never,Yes,Short videos,4 to 6 hours_2 to 4 hours,3 to 5 times_Rarely or never,1,0,-1.0,2
+24,Female,1st Year,More than 8 hours,No,2 to 4 hours,Never,Rarely or never,Yes,Talking to someone,More than 8 hours_2 to 4 hours,Never_Rarely or never,0,0,-1.0,0
+20,Prefer not to say,1st Year,6 to 8 hours,Yes,2 to 4 hours,3 to 5 times,2 to 3 times a week,No,Journaling,6 to 8 hours_2 to 4 hours,3 to 5 times_2 to 3 times a week,0,0,-1.0,2
+20,Male,1st Year,Less than 4 hours,No,More than 6 hours,Never,2 to 3 times a week,Yes,Motivational text,Less than 4 hours_More than 6 hours,Never_2 to 3 times a week,1,1,-1.0,0
+23,Male,2nd Year,4 to 6 hours,No,Less than 2 hours,3 to 5 times,Daily,Yes,Talking to someone,4 to 6 hours_Less than 2 hours,3 to 5 times_Daily,1,0,-1.0,2
+21,Female,1st Year,6 to 8 hours,No,Less than 2 hours,3 to 5 times,Rarely or never,No,Journaling,6 to 8 hours_Less than 2 hours,3 to 5 times_Rarely or never,0,0,-1.0,2
+19,Female,3rd Year,4 to 6 hours,Yes,More than 6 hours,3 to 5 times,Once a week,No,Talking to someone,4 to 6 hours_More than 6 hours,3 to 5 times_Once a week,1,1,-1.0,2
+19,Female,1st Year,4 to 6 hours,Yes,More than 6 hours,1 to 2 times,Once a week,Yes,Talking to someone,4 to 6 hours_More than 6 hours,1 to 2 times_Once a week,1,1,-1.0,1
+22,Male,3rd Year,4 to 6 hours,No,More than 6 hours,Never,Daily,No,Journaling,4 to 6 hours_More than 6 hours,Never_Daily,1,1,-1.0,0
+23,Female,4th Year,6 to 8 hours,Yes,Less than 2 hours,Never,Daily,Yes,Talking to someone,6 to 8 hours_Less than 2 hours,Never_Daily,0,0,-1.0,0
+18,Male,4th Year,4 to 6 hours,Yes,More than 6 hours,1 to 2 times,Daily,No,Motivational text,4 to 6 hours_More than 6 hours,1 to 2 times_Daily,1,1,-1.0,1
+22,Male,3rd Year,6 to 8 hours,Yes,2 to 4 hours,3 to 5 times,Once a week,Yes,Talking to someone,6 to 8 hours_2 to 4 hours,3 to 5 times_Once a week,0,0,-1.0,2
+23,Male,2nd Year,6 to 8 hours,No,4 to 6 hours,1 to 2 times,Once a week,Yes,Talking to someone,6 to 8 hours_4 to 6 hours,1 to 2 times_Once a week,0,1,-1.0,1
+21,Female,3rd Year,4 to 6 hours,Yes,More than 6 hours,3 to 5 times,Daily,No,Short videos,4 to 6 hours_More than 6 hours,3 to 5 times_Daily,1,1,-1.0,2
+21,Female,3rd Year,6 to 8 hours,Yes,4 to 6 hours,Never,2 to 3 times a week,No,Short videos,6 to 8 hours_4 to 6 hours,Never_2 to 3 times a week,0,1,-1.0,0
+21,Female,2nd Year,4 to 6 hours,No,Less than 2 hours,1 to 2 times,Once a week,Yes,Talking to someone,4 to 6 hours_Less than 2 hours,1 to 2 times_Once a week,1,0,-1.0,1
+21,Male,1st Year,Less than 4 hours,No,4 to 6 hours,1 to 2 times,2 to 3 times a week,Yes,Journaling,Less than 4 hours_4 to 6 hours,1 to 2 times_2 to 3 times a week,1,1,-1.0,1
+21,Female,4th Year,Less than 4 hours,No,4 to 6 hours,1 to 2 times,Rarely or never,No,Talking to someone,Less than 4 hours_4 to 6 hours,1 to 2 times_Rarely or never,1,1,-1.0,1
+23,Male,2nd Year,6 to 8 hours,Yes,4 to 6 hours,3 to 5 times,Once a week,Yes,Talking to someone,6 to 8 hours_4 to 6 hours,3 to 5 times_Once a week,0,1,-1.0,2
+23,Female,1st Year,6 to 8 hours,Yes,2 to 4 hours,3 to 5 times,Daily,No,Motivational text,6 to 8 hours_2 to 4 hours,3 to 5 times_Daily,0,0,-1.0,2
+20,Male,2nd Year,4 to 6 hours,Yes,More than 6 hours,3 to 5 times,Once a week,Yes,Talking to someone,4 to 6 hours_More than 6 hours,3 to 5 times_Once a week,1,1,-1.0,2
+25,Male,2nd Year,Less than 4 hours,No,2 to 4 hours,Never,2 to 3 times a week,Yes,Talking to someone,Less than 4 hours_2 to 4 hours,Never_2 to 3 times a week,1,0,-1.0,0
+19,Female,4th Year,4 to 6 hours,Yes,More than 6 hours,More than 5 times,2 to 3 times a week,Yes,Journaling,4 to 6 hours_More than 6 hours,More than 5 times_2 to 3 times a week,1,1,-1.0,3
+24,Male,3rd Year,4 to 6 hours,No,4 to 6 hours,1 to 2 times,2 to 3 times a week,No,Short videos,4 to 6 hours_4 to 6 hours,1 to 2 times_2 to 3 times a week,1,1,-1.0,1
+21,Female,4th Year,6 to 8 hours,Yes,Less than 2 hours,3 to 5 times,Once a week,No,Talking to someone,6 to 8 hours_Less than 2 hours,3 to 5 times_Once a week,0,0,-1.0,2
+18,Female,1st Year,4 to 6 hours,No,More than 6 hours,Never,Daily,Yes,Talking to someone,4 to 6 hours_More than 6 hours,Never_Daily,1,1,-1.0,0
+24,Male,2nd Year,Less than 4 hours,Yes,4 to 6 hours,1 to 2 times,2 to 3 times a week,Yes,Journaling,Less than 4 hours_4 to 6 hours,1 to 2 times_2 to 3 times a week,1,1,-1.0,1
+23,Female,2nd Year,4 to 6 hours,No,4 to 6 hours,3 to 5 times,Once a week,No,Short videos,4 to 6 hours_4 to 6 hours,3 to 5 times_Once a week,1,1,-1.0,2
+18,Male,1st Year,Less than 4 hours,No,More than 6 hours,3 to 5 times,Once a week,Yes,Talking to someone,Less than 4 hours_More than 6 hours,3 to 5 times_Once a week,1,1,-1.0,2
+18,Female,2nd Year,4 to 6 hours,No,More than 6 hours,Never,Rarely or never,No,Short videos,4 to 6 hours_More than 6 hours,Never_Rarely or never,1,1,-1.0,0
+18,Prefer not to say,4th Year,4 to 6 hours,Yes,4 to 6 hours,More than 5 times,Once a week,No,Short videos,4 to 6 hours_4 to 6 hours,More than 5 times_Once a week,1,1,-1.0,3
+20,Female,1st Year,6 to 8 hours,No,2 to 4 hours,1 to 2 times,2 to 3 times a week,No,Short videos,6 to 8 hours_2 to 4 hours,1 to 2 times_2 to 3 times a week,0,0,-1.0,1
+23,Male,3rd Year,4 to 6 hours,No,More than 6 hours,3 to 5 times,Once a week,No,Talking to someone,4 to 6 hours_More than 6 hours,3 to 5 times_Once a week,1,1,-1.0,2
+18,Prefer not to say,1st Year,6 to 8 hours,Yes,4 to 6 hours,3 to 5 times,Once a week,Yes,Motivational text,6 to 8 hours_4 to 6 hours,3 to 5 times_Once a week,0,1,-1.0,2
+21,Female,1st Year,4 to 6 hours,Yes,2 to 4 hours,3 to 5 times,Daily,No,Talking to someone,4 to 6 hours_2 to 4 hours,3 to 5 times_Daily,1,0,-1.0,2
+22,Male,1st Year,6 to 8 hours,No,4 to 6 hours,Never,2 to 3 times a week,Yes,Talking to someone,6 to 8 hours_4 to 6 hours,Never_2 to 3 times a week,0,1,-1.0,0
+18,Male,4th Year,6 to 8 hours,No,2 to 4 hours,More than 5 times,2 to 3 times a week,No,Journaling,6 to 8 hours_2 to 4 hours,More than 5 times_2 to 3 times a week,0,0,-1.0,3
+20,Female,4th Year,More than 8 hours,No,More than 6 hours,3 to 5 times,2 to 3 times a week,Yes,Motivational text,More than 8 hours_More than 6 hours,3 to 5 times_2 to 3 times a week,0,1,-1.0,2
+24,Female,4th Year,Less than 4 hours,No,More than 6 hours,1 to 2 times,Rarely or never,Yes,Talking to someone,Less than 4 hours_More than 6 hours,1 to 2 times_Rarely or never,1,1,-1.0,1
+23,Female,2nd Year,Less than 4 hours,No,4 to 6 hours,1 to 2 times,2 to 3 times a week,Yes,Motivational text,Less than 4 hours_4 to 6 hours,1 to 2 times_2 to 3 times a week,1,1,-1.0,1
+25,Female,1st Year,More than 8 hours,No,4 to 6 hours,3 to 5 times,Rarely or never,Yes,Motivational text,More than 8 hours_4 to 6 hours,3 to 5 times_Rarely or never,0,1,-1.0,2
+20,Female,3rd Year,Less than 4 hours,No,More than 6 hours,Never,Once a week,Yes,Short videos,Less than 4 hours_More than 6 hours,Never_Once a week,1,1,-1.0,0
+18,Male,2nd Year,4 to 6 hours,No,2 to 4 hours,1 to 2 times,Once a week,Yes,Journaling,4 to 6 hours_2 to 4 hours,1 to 2 times_Once a week,1,0,-1.0,1
+23,Male,4th Year,More than 8 hours,Yes,Less than 2 hours,3 to 5 times,2 to 3 times a week,Yes,Short videos,More than 8 hours_Less than 2 hours,3 to 5 times_2 to 3 times a week,0,0,-1.0,2
+22,Male,1st Year,4 to 6 hours,Yes,Less than 2 hours,3 to 5 times,2 to 3 times a week,No,Journaling,4 to 6 hours_Less than 2 hours,3 to 5 times_2 to 3 times a week,1,0,-1.0,2
+18,Female,2nd Year,6 to 8 hours,No,Less than 2 hours,1 to 2 times,2 to 3 times a week,Yes,Short videos,6 to 8 hours_Less than 2 hours,1 to 2 times_2 to 3 times a week,0,0,-1.0,1
+20,Male,1st Year,4 to 6 hours,Yes,4 to 6 hours,Never,Rarely or never,No,Motivational text,4 to 6 hours_4 to 6 hours,Never_Rarely or never,1,1,-1.0,0
+19,Female,2nd Year,4 to 6 hours,No,More than 6 hours,Never,Once a week,Yes,Talking to someone,4 to 6 hours_More than 6 hours,Never_Once a week,1,1,-1.0,0
+21,Female,3rd Year,4 to 6 hours,Yes,2 to 4 hours,Never,Rarely or never,Yes,Talking to someone,4 to 6 hours_2 to 4 hours,Never_Rarely or never,1,0,-1.0,0
+25,Female,2nd Year,4 to 6 hours,No,4 to 6 hours,1 to 2 times,Daily,No,Talking to someone,4 to 6 hours_4 to 6 hours,1 to 2 times_Daily,1,1,-1.0,1
+24,Male,2nd Year,More than 8 hours,Yes,4 to 6 hours,3 to 5 times,Once a week,No,Short videos,More than 8 hours_4 to 6 hours,3 to 5 times_Once a week,0,1,-1.0,2
+20,Female,2nd Year,4 to 6 hours,No,2 to 4 hours,3 to 5 times,Rarely or never,No,Talking to someone,4 to 6 hours_2 to 4 hours,3 to 5 times_Rarely or never,1,0,-1.0,2
+23,Male,2nd Year,Less than 4 hours,Yes,Less than 2 hours,3 to 5 times,Once a week,Yes,Short videos,Less than 4 hours_Less than 2 hours,3 to 5 times_Once a week,1,0,-1.0,2
+25,Female,4th Year,6 to 8 hours,No,2 to 4 hours,Never,Once a week,Yes,Talking to someone,6 to 8 hours_2 to 4 hours,Never_Once a week,0,0,-1.0,0
+25,Male,4th Year,4 to 6 hours,No,4 to 6 hours,More than 5 times,Once a week,Yes,Motivational text,4 to 6 hours_4 to 6 hours,More than 5 times_Once a week,1,1,-1.0,3
+25,Male,4th Year,6 to 8 hours,Yes,2 to 4 hours,3 to 5 times,Once a week,Yes,Short videos,6 to 8 hours_2 to 4 hours,3 to 5 times_Once a week,0,0,-1.0,2
+18,Female,4th Year,6 to 8 hours,Yes,4 to 6 hours,More than 5 times,2 to 3 times a week,No,Short videos,6 to 8 hours_4 to 6 hours,More than 5 times_2 to 3 times a week,0,1,-1.0,3
+21,Male,2nd Year,Less than 4 hours,Yes,4 to 6 hours,Never,Rarely or never,No,Motivational text,Less than 4 hours_4 to 6 hours,Never_Rarely or never,1,1,-1.0,0
+18,Male,3rd Year,6 to 8 hours,Yes,Less than 2 hours,Never,Once a week,Yes,Journaling,6 to 8 hours_Less than 2 hours,Never_Once a week,0,0,-1.0,0
+23,Female,2nd Year,6 to 8 hours,Yes,2 to 4 hours,More than 5 times,Once a week,No,Journaling,6 to 8 hours_2 to 4 hours,More than 5 times_Once a week,0,0,-1.0,3
+18,Female,2nd Year,6 to 8 hours,Yes,4 to 6 hours,Never,2 to 3 times a week,No,Talking to someone,6 to 8 hours_4 to 6 hours,Never_2 to 3 times a week,0,1,-1.0,0
+19,Female,4th Year,More than 8 hours,Yes,Less than 2 hours,1 to 2 times,Once a week,No,Journaling,More than 8 hours_Less than 2 hours,1 to 2 times_Once a week,0,0,-1.0,1
+21,Female,1st Year,More than 8 hours,Yes,2 to 4 hours,Never,Rarely or never,Yes,Talking to someone,More than 8 hours_2 to 4 hours,Never_Rarely or never,0,0,-1.0,0
+21,Female,4th Year,Less than 4 hours,No,4 to 6 hours,3 to 5 times,Once a week,No,Motivational text,Less than 4 hours_4 to 6 hours,3 to 5 times_Once a week,1,1,-1.0,2
+23,Male,2nd Year,6 to 8 hours,Yes,More than 6 hours,1 to 2 times,2 to 3 times a week,No,Short videos,6 to 8 hours_More than 6 hours,1 to 2 times_2 to 3 times a week,0,1,-1.0,1
+24,Male,3rd Year,Less than 4 hours,Yes,More than 6 hours,Never,Once a week,Yes,Motivational text,Less than 4 hours_More than 6 hours,Never_Once a week,1,1,-1.0,0
+19,Male,3rd Year,4 to 6 hours,No,4 to 6 hours,1 to 2 times,2 to 3 times a week,Yes,Talking to someone,4 to 6 hours_4 to 6 hours,1 to 2 times_2 to 3 times a week,1,1,-1.0,1
+20,Prefer not to say,4th Year,6 to 8 hours,Yes,Less than 2 hours,More than 5 times,2 to 3 times a week,No,Talking to someone,6 to 8 hours_Less than 2 hours,More than 5 times_2 to 3 times a week,0,0,-1.0,3
+18,Female,3rd Year,6 to 8 hours,No,2 to 4 hours,3 to 5 times,Once a week,No,Talking to someone,6 to 8 hours_2 to 4 hours,3 to 5 times_Once a week,0,0,-1.0,2
+22,Male,3rd Year,4 to 6 hours,Yes,4 to 6 hours,3 to 5 times,2 to 3 times a week,No,Motivational text,4 to 6 hours_4 to 6 hours,3 to 5 times_2 to 3 times a week,1,1,-1.0,2
+18,Female,1st Year,4 to 6 hours,No,2 to 4 hours,1 to 2 times,2 to 3 times a week,Yes,Motivational text,4 to 6 hours_2 to 4 hours,1 to 2 times_2 to 3 times a week,1,0,-1.0,1
+25,Prefer not to say,3rd Year,Less than 4 hours,No,2 to 4 hours,1 to 2 times,Once a week,No,Journaling,Less than 4 hours_2 to 4 hours,1 to 2 times_Once a week,1,0,-1.0,1
+18,Male,1st Year,6 to 8 hours,Yes,4 to 6 hours,3 to 5 times,Rarely or never,Yes,Talking to someone,6 to 8 hours_4 to 6 hours,3 to 5 times_Rarely or never,0,1,-1.0,2
+20,Female,3rd Year,4 to 6 hours,No,Less than 2 hours,3 to 5 times,Once a week,No,Talking to someone,4 to 6 hours_Less than 2 hours,3 to 5 times_Once a week,1,0,-1.0,2
+18,Female,3rd Year,More than 8 hours,No,Less than 2 hours,3 to 5 times,Rarely or never,No,Journaling,More than 8 hours_Less than 2 hours,3 to 5 times_Rarely or never,0,0,-1.0,2
+19,Female,3rd Year,6 to 8 hours,Yes,4 to 6 hours,Never,2 to 3 times a week,No,Journaling,6 to 8 hours_4 to 6 hours,Never_2 to 3 times a week,0,1,-1.0,0
+19,Male,1st Year,Less than 4 hours,Yes,Less than 2 hours,3 to 5 times,Daily,No,Short videos,Less than 4 hours_Less than 2 hours,3 to 5 times_Daily,1,0,-1.0,2
+21,Female,1st Year,4 to 6 hours,No,2 to 4 hours,3 to 5 times,2 to 3 times a week,No,Talking to someone,4 to 6 hours_2 to 4 hours,3 to 5 times_2 to 3 times a week,1,0,-1.0,2
+23,Prefer not to say,3rd Year,6 to 8 hours,Yes,2 to 4 hours,1 to 2 times,2 to 3 times a week,No,Short videos,6 to 8 hours_2 to 4 hours,1 to 2 times_2 to 3 times a week,0,0,-1.0,1
+24,Female,1st Year,6 to 8 hours,Yes,Less than 2 hours,3 to 5 times,Once a week,No,Motivational text,6 to 8 hours_Less than 2 hours,3 to 5 times_Once a week,0,0,-1.0,2
+22,Female,1st Year,4 to 6 hours,No,More than 6 hours,Never,2 to 3 times a week,Yes,Talking to someone,4 to 6 hours_More than 6 hours,Never_2 to 3 times a week,1,1,-1.0,0
+25,Prefer not to say,1st Year,4 to 6 hours,Yes,More than 6 hours,1 to 2 times,Once a week,Yes,Talking to someone,4 to 6 hours_More than 6 hours,1 to 2 times_Once a week,1,1,-1.0,1
+18,Female,4th Year,6 to 8 hours,Yes,4 to 6 hours,3 to 5 times,Once a week,No,Journaling,6 to 8 hours_4 to 6 hours,3 to 5 times_Once a week,0,1,-1.0,2
+18,Male,3rd Year,Less than 4 hours,No,2 to 4 hours,1 to 2 times,Daily,Yes,Short videos,Less than 4 hours_2 to 4 hours,1 to 2 times_Daily,1,0,-1.0,1
+20,Female,2nd Year,Less than 4 hours,Yes,2 to 4 hours,More than 5 times,Rarely or never,No,Short videos,Less than 4 hours_2 to 4 hours,More than 5 times_Rarely or never,1,0,-1.0,3
+23,Female,2nd Year,6 to 8 hours,No,Less than 2 hours,More than 5 times,Daily,No,Motivational text,6 to 8 hours_Less than 2 hours,More than 5 times_Daily,0,0,-1.0,3
+19,Male,2nd Year,4 to 6 hours,No,2 to 4 hours,Never,Rarely or never,Yes,Talking to someone,4 to 6 hours_2 to 4 hours,Never_Rarely or never,1,0,-1.0,0
+22,Female,4th Year,4 to 6 hours,Yes,4 to 6 hours,1 to 2 times,Once a week,No,Motivational text,4 to 6 hours_4 to 6 hours,1 to 2 times_Once a week,1,1,-1.0,1
+21,Prefer not to say,3rd Year,Less than 4 hours,Yes,More than 6 hours,3 to 5 times,2 to 3 times a week,Yes,Talking to someone,Less than 4 hours_More than 6 hours,3 to 5 times_2 to 3 times a week,1,1,-1.0,2
+19,Prefer not to say,1st Year,6 to 8 hours,No,More than 6 hours,More than 5 times,Rarely or never,Yes,Short videos,6 to 8 hours_More than 6 hours,More than 5 times_Rarely or never,0,1,-1.0,3
+25,Female,1st Year,Less than 4 hours,No,More than 6 hours,Never,Once a week,Yes,Motivational text,Less than 4 hours_More than 6 hours,Never_Once a week,1,1,-1.0,0
+23,Male,1st Year,6 to 8 hours,No,Less than 2 hours,1 to 2 times,Rarely or never,No,Motivational text,6 to 8 hours_Less than 2 hours,1 to 2 times_Rarely or never,0,0,-1.0,1
+25,Prefer not to say,3rd Year,4 to 6 hours,Yes,4 to 6 hours,1 to 2 times,Once a week,No,Talking to someone,4 to 6 hours_4 to 6 hours,1 to 2 times_Once a week,1,1,-1.0,1
+24,Female,4th Year,Less than 4 hours,No,More than 6 hours,Never,Rarely or never,Yes,Motivational text,Less than 4 hours_More than 6 hours,Never_Rarely or never,1,1,-1.0,0
+21,Male,2nd Year,4 to 6 hours,Yes,4 to 6 hours,More than 5 times,Daily,Yes,Short videos,4 to 6 hours_4 to 6 hours,More than 5 times_Daily,1,1,-1.0,3
+24,Prefer not to say,1st Year,6 to 8 hours,Yes,2 to 4 hours,1 to 2 times,Once a week,No,Short videos,6 to 8 hours_2 to 4 hours,1 to 2 times_Once a week,0,0,-1.0,1
+20,Female,1st Year,More than 8 hours,Yes,More than 6 hours,More than 5 times,2 to 3 times a week,No,Journaling,More than 8 hours_More than 6 hours,More than 5 times_2 to 3 times a week,0,1,-1.0,3
+25,Female,4th Year,4 to 6 hours,Yes,4 to 6 hours,1 to 2 times,Once a week,Yes,Journaling,4 to 6 hours_4 to 6 hours,1 to 2 times_Once a week,1,1,-1.0,1
+20,Female,2nd Year,6 to 8 hours,Yes,2 to 4 hours,More than 5 times,2 to 3 times a week,No,Journaling,6 to 8 hours_2 to 4 hours,More than 5 times_2 to 3 times a week,0,0,-1.0,3
+18,Male,4th Year,6 to 8 hours,Yes,Less than 2 hours,More than 5 times,Rarely or never,No,Short videos,6 to 8 hours_Less than 2 hours,More than 5 times_Rarely or never,0,0,-1.0,3
+24,Male,3rd Year,Less than 4 hours,No,2 to 4 hours,More than 5 times,Once a week,Yes,Short videos,Less than 4 hours_2 to 4 hours,More than 5 times_Once a week,1,0,-1.0,3
+23,Male,2nd Year,4 to 6 hours,No,4 to 6 hours,1 to 2 times,Daily,Yes,Journaling,4 to 6 hours_4 to 6 hours,1 to 2 times_Daily,1,1,-1.0,1
+25,Female,1st Year,4 to 6 hours,Yes,2 to 4 hours,Never,2 to 3 times a week,No,Talking to someone,4 to 6 hours_2 to 4 hours,Never_2 to 3 times a week,1,0,-1.0,0
+22,Male,1st Year,4 to 6 hours,No,More than 6 hours,3 to 5 times,Rarely or never,Yes,Talking to someone,4 to 6 hours_More than 6 hours,3 to 5 times_Rarely or never,1,1,-1.0,2
+21,Male,3rd Year,More than 8 hours,No,2 to 4 hours,1 to 2 times,Once a week,No,Motivational text,More than 8 hours_2 to 4 hours,1 to 2 times_Once a week,0,0,-1.0,1
+19,Male,4th Year,Less than 4 hours,No,2 to 4 hours,1 to 2 times,Once a week,Yes,Journaling,Less than 4 hours_2 to 4 hours,1 to 2 times_Once a week,1,0,-1.0,1
+23,Female,3rd Year,Less than 4 hours,No,4 to 6 hours,Never,Daily,Yes,Journaling,Less than 4 hours_4 to 6 hours,Never_Daily,1,1,-1.0,0
+23,Prefer not to say,3rd Year,Less than 4 hours,Yes,More than 6 hours,Never,Rarely or never,No,Talking to someone,Less than 4 hours_More than 6 hours,Never_Rarely or never,1,1,-1.0,0
+20,Male,1st Year,4 to 6 hours,No,More than 6 hours,Never,Once a week,No,Journaling,4 to 6 hours_More than 6 hours,Never_Once a week,1,1,-1.0,0
+24,Male,4th Year,6 to 8 hours,No,4 to 6 hours,Never,Rarely or never,Yes,Motivational text,6 to 8 hours_4 to 6 hours,Never_Rarely or never,0,1,-1.0,0
+25,Female,4th Year,More than 8 hours,No,4 to 6 hours,1 to 2 times,Once a week,Yes,Short videos,More than 8 hours_4 to 6 hours,1 to 2 times_Once a week,0,1,-1.0,1
+25,Female,2nd Year,4 to 6 hours,No,More than 6 hours,Never,Rarely or never,No,Talking to someone,4 to 6 hours_More than 6 hours,Never_Rarely or never,1,1,-1.0,0
+18,Male,4th Year,6 to 8 hours,Yes,2 to 4 hours,3 to 5 times,Daily,Yes,Journaling,6 to 8 hours_2 to 4 hours,3 to 5 times_Daily,0,0,-1.0,2
+18,Female,3rd Year,Less than 4 hours,No,More than 6 hours,Never,Once a week,Yes,Talking to someone,Less than 4 hours_More than 6 hours,Never_Once a week,1,1,-1.0,0
+21,Male,3rd Year,4 to 6 hours,Yes,2 to 4 hours,More than 5 times,Daily,No,Short videos,4 to 6 hours_2 to 4 hours,More than 5 times_Daily,1,0,-1.0,3
+20,Male,3rd Year,6 to 8 hours,Yes,Less than 2 hours,1 to 2 times,2 to 3 times a week,No,Talking to someone,6 to 8 hours_Less than 2 hours,1 to 2 times_2 to 3 times a week,0,0,-1.0,1
+23,Female,4th Year,4 to 6 hours,Yes,Less than 2 hours,3 to 5 times,Daily,No,Motivational text,4 to 6 hours_Less than 2 hours,3 to 5 times_Daily,1,0,-1.0,2
+25,Male,3rd Year,Less than 4 hours,No,More than 6 hours,Never,Rarely or never,Yes,Talking to someone,Less than 4 hours_More than 6 hours,Never_Rarely or never,1,1,-1.0,0
+22,Prefer not to say,1st Year,6 to 8 hours,No,More than 6 hours,Never,2 to 3 times a week,Yes,Talking to someone,6 to 8 hours_More than 6 hours,Never_2 to 3 times a week,0,1,-1.0,0
+20,Male,2nd Year,Less than 4 hours,No,4 to 6 hours,Never,Rarely or never,No,Motivational text,Less than 4 hours_4 to 6 hours,Never_Rarely or never,1,1,-1.0,0
+21,Female,4th Year,6 to 8 hours,No,Less than 2 hours,1 to 2 times,Rarely or never,Yes,Talking to someone,6 to 8 hours_Less than 2 hours,1 to 2 times_Rarely or never,0,0,-1.0,1
+21,Female,1st Year,More than 8 hours,Yes,4 to 6 hours,More than 5 times,2 to 3 times a week,No,Journaling,More than 8 hours_4 to 6 hours,More than 5 times_2 to 3 times a week,0,1,-1.0,3
+20,Male,2nd Year,Less than 4 hours,No,More than 6 hours,Never,Daily,Yes,Talking to someone,Less than 4 hours_More than 6 hours,Never_Daily,1,1,-1.0,0
+21,Female,2nd Year,Less than 4 hours,No,4 to 6 hours,1 to 2 times,Rarely or never,Yes,Short videos,Less than 4 hours_4 to 6 hours,1 to 2 times_Rarely or never,1,1,-1.0,1
+20,Male,2nd Year,6 to 8 hours,Yes,4 to 6 hours,More than 5 times,Daily,Yes,Talking to someone,6 to 8 hours_4 to 6 hours,More than 5 times_Daily,0,1,-1.0,3
+19,Prefer not to say,3rd Year,Less than 4 hours,No,More than 6 hours,Never,Rarely or never,Yes,Journaling,Less than 4 hours_More than 6 hours,Never_Rarely or never,1,1,-1.0,0
+20,Male,4th Year,6 to 8 hours,Yes,More than 6 hours,1 to 2 times,Daily,No,Talking to someone,6 to 8 hours_More than 6 hours,1 to 2 times_Daily,0,1,-1.0,1
+24,Male,1st Year,Less than 4 hours,No,2 to 4 hours,Never,Once a week,No,Short videos,Less than 4 hours_2 to 4 hours,Never_Once a week,1,0,-1.0,0
+20,Male,1st Year,6 to 8 hours,Yes,Less than 2 hours,3 to 5 times,2 to 3 times a week,Yes,Journaling,6 to 8 hours_Less than 2 hours,3 to 5 times_2 to 3 times a week,0,0,-1.0,2
+21,Prefer not to say,1st Year,6 to 8 hours,No,Less than 2 hours,More than 5 times,Once a week,No,Short videos,6 to 8 hours_Less than 2 hours,More than 5 times_Once a week,0,0,-1.0,3
+25,Female,4th Year,6 to 8 hours,No,Less than 2 hours,Never,Once a week,Yes,Journaling,6 to 8 hours_Less than 2 hours,Never_Once a week,0,0,-1.0,0
+24,Female,3rd Year,4 to 6 hours,No,More than 6 hours,1 to 2 times,Rarely or never,Yes,Journaling,4 to 6 hours_More than 6 hours,1 to 2 times_Rarely or never,1,1,-1.0,1
+21,Male,2nd Year,4 to 6 hours,No,More than 6 hours,3 to 5 times,Rarely or never,Yes,Talking to someone,4 to 6 hours_More than 6 hours,3 to 5 times_Rarely or never,1,1,-1.0,2
+18,Female,4th Year,6 to 8 hours,Yes,4 to 6 hours,3 to 5 times,2 to 3 times a week,No,Talking to someone,6 to 8 hours_4 to 6 hours,3 to 5 times_2 to 3 times a week,0,1,-1.0,2
+18,Male,4th Year,6 to 8 hours,Yes,4 to 6 hours,More than 5 times,Daily,No,Talking to someone,6 to 8 hours_4 to 6 hours,More than 5 times_Daily,0,1,-1.0,3
+25,Female,4th Year,Less than 4 hours,No,More than 6 hours,Never,Rarely or never,No,Talking to someone,Less than 4 hours_More than 6 hours,Never_Rarely or never,1,1,-1.0,0
+25,Male,4th Year,4 to 6 hours,Yes,Less than 2 hours,Never,Daily,No,Talking to someone,4 to 6 hours_Less than 2 hours,Never_Daily,1,0,-1.0,0
+24,Male,2nd Year,Less than 4 hours,No,Less than 2 hours,1 to 2 times,Rarely or never,Yes,Talking to someone,Less than 4 hours_Less than 2 hours,1 to 2 times_Rarely or never,1,0,-1.0,1
+19,Male,4th Year,4 to 6 hours,No,4 to 6 hours,3 to 5 times,Daily,Yes,Journaling,4 to 6 hours_4 to 6 hours,3 to 5 times_Daily,1,1,-1.0,2
+25,Female,2nd Year,6 to 8 hours,No,Less than 2 hours,3 to 5 times,Rarely or never,Yes,Short videos,6 to 8 hours_Less than 2 hours,3 to 5 times_Rarely or never,0,0,-1.0,2
+18,Female,4th Year,Less than 4 hours,Yes,Less than 2 hours,1 to 2 times,Once a week,Yes,Journaling,Less than 4 hours_Less than 2 hours,1 to 2 times_Once a week,1,0,-1.0,1
+20,Male,3rd Year,4 to 6 hours,Yes,2 to 4 hours,3 to 5 times,2 to 3 times a week,No,Journaling,4 to 6 hours_2 to 4 hours,3 to 5 times_2 to 3 times a week,1,0,-1.0,2
+21,Female,4th Year,4 to 6 hours,No,More than 6 hours,Never,Rarely or never,Yes,Motivational text,4 to 6 hours_More than 6 hours,Never_Rarely or never,1,1,-1.0,0
+18,Female,3rd Year,6 to 8 hours,Yes,2 to 4 hours,More than 5 times,Daily,No,Motivational text,6 to 8 hours_2 to 4 hours,More than 5 times_Daily,0,0,-1.0,3
+18,Female,1st Year,6 to 8 hours,No,4 to 6 hours,1 to 2 times,Once a week,No,Talking to someone,6 to 8 hours_4 to 6 hours,1 to 2 times_Once a week,0,1,-1.0,1
+19,Male,3rd Year,4 to 6 hours,No,More than 6 hours,1 to 2 times,Once a week,No,Talking to someone,4 to 6 hours_More than 6 hours,1 to 2 times_Once a week,1,1,-1.0,1
+24,Male,4th Year,6 to 8 hours,Yes,2 to 4 hours,Never,2 to 3 times a week,No,Motivational text,6 to 8 hours_2 to 4 hours,Never_2 to 3 times a week,0,0,-1.0,0
+24,Female,4th Year,6 to 8 hours,Yes,More than 6 hours,1 to 2 times,Once a week,No,Journaling,6 to 8 hours_More than 6 hours,1 to 2 times_Once a week,0,1,-1.0,1
+23,Male,1st Year,4 to 6 hours,Yes,4 to 6 hours,1 to 2 times,Once a week,No,Talking to someone,4 to 6 hours_4 to 6 hours,1 to 2 times_Once a week,1,1,-1.0,1
+19,Male,1st Year,4 to 6 hours,No,4 to 6 hours,3 to 5 times,2 to 3 times a week,Yes,Short videos,4 to 6 hours_4 to 6 hours,3 to 5 times_2 to 3 times a week,1,1,-1.0,2
+20,Female,1st Year,Less than 4 hours,No,More than 6 hours,1 to 2 times,Rarely or never,Yes,Talking to someone,Less than 4 hours_More than 6 hours,1 to 2 times_Rarely or never,1,1,-1.0,1
+24,Prefer not to say,3rd Year,4 to 6 hours,Yes,4 to 6 hours,1 to 2 times,2 to 3 times a week,Yes,Journaling,4 to 6 hours_4 to 6 hours,1 to 2 times_2 to 3 times a week,1,1,-1.0,1
+21,Male,4th Year,6 to 8 hours,Yes,4 to 6 hours,Never,2 to 3 times a week,No,Motivational text,6 to 8 hours_4 to 6 hours,Never_2 to 3 times a week,0,1,-1.0,0
+25,Male,1st Year,4 to 6 hours,Yes,4 to 6 hours,1 to 2 times,Once a week,Yes,Talking to someone,4 to 6 hours_4 to 6 hours,1 to 2 times_Once a week,1,1,-1.0,1
+19,Female,3rd Year,4 to 6 hours,Yes,2 to 4 hours,Never,Daily,Yes,Journaling,4 to 6 hours_2 to 4 hours,Never_Daily,1,0,-1.0,0
+25,Male,4th Year,6 to 8 hours,No,2 to 4 hours,More than 5 times,Daily,Yes,Motivational text,6 to 8 hours_2 to 4 hours,More than 5 times_Daily,0,0,-1.0,3
+18,Male,3rd Year,Less than 4 hours,No,4 to 6 hours,1 to 2 times,2 to 3 times a week,Yes,Talking to someone,Less than 4 hours_4 to 6 hours,1 to 2 times_2 to 3 times a week,1,1,-1.0,1
+21,Male,3rd Year,Less than 4 hours,No,2 to 4 hours,Never,Once a week,Yes,Talking to someone,Less than 4 hours_2 to 4 hours,Never_Once a week,1,0,-1.0,0
+21,Female,3rd Year,More than 8 hours,Yes,4 to 6 hours,Never,Once a week,No,Talking to someone,More than 8 hours_4 to 6 hours,Never_Once a week,0,1,-1.0,0
+18,Female,3rd Year,4 to 6 hours,No,More than 6 hours,3 to 5 times,2 to 3 times a week,No,Motivational text,4 to 6 hours_More than 6 hours,3 to 5 times_2 to 3 times a week,1,1,-1.0,2
+19,Male,2nd Year,Less than 4 hours,No,More than 6 hours,3 to 5 times,Rarely or never,Yes,Talking to someone,Less than 4 hours_More than 6 hours,3 to 5 times_Rarely or never,1,1,-1.0,2
+18,Male,3rd Year,Less than 4 hours,No,Less than 2 hours,3 to 5 times,Daily,Yes,Short videos,Less than 4 hours_Less than 2 hours,3 to 5 times_Daily,1,0,-1.0,2
+25,Male,3rd Year,4 to 6 hours,Yes,2 to 4 hours,3 to 5 times,Once a week,No,Journaling,4 to 6 hours_2 to 4 hours,3 to 5 times_Once a week,1,0,-1.0,2
+23,Female,4th Year,6 to 8 hours,Yes,2 to 4 hours,More than 5 times,2 to 3 times a week,No,Short videos,6 to 8 hours_2 to 4 hours,More than 5 times_2 to 3 times a week,0,0,-1.0,3
+21,Male,3rd Year,6 to 8 hours,No,More than 6 hours,Never,Once a week,No,Journaling,6 to 8 hours_More than 6 hours,Never_Once a week,0,1,-1.0,0
+22,Male,4th Year,4 to 6 hours,Yes,4 to 6 hours,Never,2 to 3 times a week,No,Journaling,4 to 6 hours_4 to 6 hours,Never_2 to 3 times a week,1,1,-1.0,0
+22,Female,1st Year,6 to 8 hours,No,Less than 2 hours,1 to 2 times,2 to 3 times a week,Yes,Journaling,6 to 8 hours_Less than 2 hours,1 to 2 times_2 to 3 times a week,0,0,-1.0,1
+25,Male,2nd Year,6 to 8 hours,Yes,2 to 4 hours,3 to 5 times,2 to 3 times a week,No,Talking to someone,6 to 8 hours_2 to 4 hours,3 to 5 times_2 to 3 times a week,0,0,-1.0,2
+20,Female,1st Year,4 to 6 hours,No,Less than 2 hours,Never,Rarely or never,No,Motivational text,4 to 6 hours_Less than 2 hours,Never_Rarely or never,1,0,-1.0,0
+24,Male,1st Year,4 to 6 hours,Yes,Less than 2 hours,1 to 2 times,2 to 3 times a week,No,Journaling,4 to 6 hours_Less than 2 hours,1 to 2 times_2 to 3 times a week,1,0,-1.0,1
+18,Male,3rd Year,Less than 4 hours,No,More than 6 hours,3 to 5 times,2 to 3 times a week,No,Talking to someone,Less than 4 hours_More than 6 hours,3 to 5 times_2 to 3 times a week,1,1,-1.0,2
+18,Male,4th Year,6 to 8 hours,Yes,4 to 6 hours,3 to 5 times,Once a week,No,Journaling,6 to 8 hours_4 to 6 hours,3 to 5 times_Once a week,0,1,-1.0,2
+20,Female,1st Year,6 to 8 hours,Yes,2 to 4 hours,Never,Once a week,Yes,Motivational text,6 to 8 hours_2 to 4 hours,Never_Once a week,0,0,-1.0,0
+20,Female,2nd Year,Less than 4 hours,No,More than 6 hours,3 to 5 times,Rarely or never,Yes,Short videos,Less than 4 hours_More than 6 hours,3 to 5 times_Rarely or never,1,1,-1.0,2
+25,Female,4th Year,Less than 4 hours,No,More than 6 hours,3 to 5 times,Once a week,No,Short videos,Less than 4 hours_More than 6 hours,3 to 5 times_Once a week,1,1,-1.0,2
+25,Male,1st Year,4 to 6 hours,Yes,4 to 6 hours,1 to 2 times,Once a week,No,Short videos,4 to 6 hours_4 to 6 hours,1 to 2 times_Once a week,1,1,-1.0,1
+20,Female,3rd Year,Less than 4 hours,Yes,Less than 2 hours,3 to 5 times,2 to 3 times a week,No,Short videos,Less than 4 hours_Less than 2 hours,3 to 5 times_2 to 3 times a week,1,0,-1.0,2
+21,Male,3rd Year,6 to 8 hours,No,4 to 6 hours,1 to 2 times,Rarely or never,No,Journaling,6 to 8 hours_4 to 6 hours,1 to 2 times_Rarely or never,0,1,-1.0,1
+25,Male,3rd Year,4 to 6 hours,Yes,2 to 4 hours,1 to 2 times,Daily,No,Short videos,4 to 6 hours_2 to 4 hours,1 to 2 times_Daily,1,0,-1.0,1
+23,Female,1st Year,4 to 6 hours,No,2 to 4 hours,3 to 5 times,2 to 3 times a week,No,Journaling,4 to 6 hours_2 to 4 hours,3 to 5 times_2 to 3 times a week,1,0,-1.0,2
+25,Male,2nd Year,6 to 8 hours,No,2 to 4 hours,More than 5 times,Rarely or never,Yes,Short videos,6 to 8 hours_2 to 4 hours,More than 5 times_Rarely or never,0,0,-1.0,3
+18,Male,4th Year,6 to 8 hours,Yes,More than 6 hours,3 to 5 times,Rarely or never,No,Talking to someone,6 to 8 hours_More than 6 hours,3 to 5 times_Rarely or never,0,1,-1.0,2
+25,Male,3rd Year,6 to 8 hours,Yes,More than 6 hours,3 to 5 times,Once a week,No,Motivational text,6 to 8 hours_More than 6 hours,3 to 5 times_Once a week,0,1,-1.0,2
+21,Male,1st Year,More than 8 hours,Yes,Less than 2 hours,More than 5 times,Rarely or never,No,Motivational text,More than 8 hours_Less than 2 hours,More than 5 times_Rarely or never,0,0,-1.0,3
+20,Male,4th Year,6 to 8 hours,Yes,More than 6 hours,3 to 5 times,Daily,No,Short videos,6 to 8 hours_More than 6 hours,3 to 5 times_Daily,0,1,-1.0,2
+18,Female,1st Year,4 to 6 hours,Yes,4 to 6 hours,More than 5 times,Once a week,No,Talking to someone,4 to 6 hours_4 to 6 hours,More than 5 times_Once a week,1,1,-1.0,3
+25,Male,3rd Year,Less than 4 hours,No,4 to 6 hours,1 to 2 times,Rarely or never,Yes,Short videos,Less than 4 hours_4 to 6 hours,1 to 2 times_Rarely or never,1,1,-1.0,1
+21,Female,1st Year,More than 8 hours,No,Less than 2 hours,More than 5 times,Once a week,No,Short videos,More than 8 hours_Less than 2 hours,More than 5 times_Once a week,0,0,-1.0,3
+23,Female,4th Year,Less than 4 hours,No,2 to 4 hours,Never,Rarely or never,Yes,Journaling,Less than 4 hours_2 to 4 hours,Never_Rarely or never,1,0,-1.0,0
+25,Male,2nd Year,More than 8 hours,No,4 to 6 hours,1 to 2 times,Once a week,Yes,Talking to someone,More than 8 hours_4 to 6 hours,1 to 2 times_Once a week,0,1,-1.0,1
+21,Male,2nd Year,Less than 4 hours,Yes,More than 6 hours,More than 5 times,Once a week,Yes,Motivational text,Less than 4 hours_More than 6 hours,More than 5 times_Once a week,1,1,-1.0,3
+23,Male,1st Year,4 to 6 hours,Yes,Less than 2 hours,1 to 2 times,2 to 3 times a week,No,Motivational text,4 to 6 hours_Less than 2 hours,1 to 2 times_2 to 3 times a week,1,0,-1.0,1
+20,Female,2nd Year,4 to 6 hours,No,2 to 4 hours,3 to 5 times,Once a week,No,Journaling,4 to 6 hours_2 to 4 hours,3 to 5 times_Once a week,1,0,-1.0,2
+25,Male,4th Year,6 to 8 hours,Yes,2 to 4 hours,More than 5 times,2 to 3 times a week,No,Journaling,6 to 8 hours_2 to 4 hours,More than 5 times_2 to 3 times a week,0,0,-1.0,3
+23,Female,4th Year,4 to 6 hours,Yes,2 to 4 hours,Never,2 to 3 times a week,No,Talking to someone,4 to 6 hours_2 to 4 hours,Never_2 to 3 times a week,1,0,-1.0,0
+18,Male,2nd Year,More than 8 hours,Yes,2 to 4 hours,Never,Once a week,No,Short videos,More than 8 hours_2 to 4 hours,Never_Once a week,0,0,-1.0,0
+20,Female,2nd Year,Less than 4 hours,No,More than 6 hours,1 to 2 times,2 to 3 times a week,Yes,Motivational text,Less than 4 hours_More than 6 hours,1 to 2 times_2 to 3 times a week,1,1,-1.0,1
+18,Male,3rd Year,6 to 8 hours,Yes,2 to 4 hours,More than 5 times,2 to 3 times a week,Yes,Short videos,6 to 8 hours_2 to 4 hours,More than 5 times_2 to 3 times a week,0,0,-1.0,3
+22,Male,4th Year,4 to 6 hours,No,4 to 6 hours,3 to 5 times,2 to 3 times a week,No,Journaling,4 to 6 hours_4 to 6 hours,3 to 5 times_2 to 3 times a week,1,1,-1.0,2
+19,Prefer not to say,3rd Year,6 to 8 hours,No,More than 6 hours,More than 5 times,2 to 3 times a week,No,Motivational text,6 to 8 hours_More than 6 hours,More than 5 times_2 to 3 times a week,0,1,-1.0,3
+25,Female,2nd Year,6 to 8 hours,No,More than 6 hours,3 to 5 times,Rarely or never,Yes,Journaling,6 to 8 hours_More than 6 hours,3 to 5 times_Rarely or never,0,1,-1.0,2
+23,Male,2nd Year,6 to 8 hours,Yes,2 to 4 hours,3 to 5 times,2 to 3 times a week,No,Journaling,6 to 8 hours_2 to 4 hours,3 to 5 times_2 to 3 times a week,0,0,-1.0,2
+19,Female,3rd Year,6 to 8 hours,Yes,More than 6 hours,1 to 2 times,Once a week,No,Journaling,6 to 8 hours_More than 6 hours,1 to 2 times_Once a week,0,1,-1.0,1
+19,Female,1st Year,6 to 8 hours,Yes,2 to 4 hours,3 to 5 times,Once a week,No,Motivational text,6 to 8 hours_2 to 4 hours,3 to 5 times_Once a week,0,0,-1.0,2
+23,Female,3rd Year,6 to 8 hours,No,More than 6 hours,3 to 5 times,Daily,No,Journaling,6 to 8 hours_More than 6 hours,3 to 5 times_Daily,0,1,-1.0,2
+20,Female,2nd Year,Less than 4 hours,Yes,4 to 6 hours,1 to 2 times,2 to 3 times a week,Yes,Talking to someone,Less than 4 hours_4 to 6 hours,1 to 2 times_2 to 3 times a week,1,1,-1.0,1
+25,Male,4th Year,More than 8 hours,Yes,2 to 4 hours,3 to 5 times,2 to 3 times a week,No,Talking to someone,More than 8 hours_2 to 4 hours,3 to 5 times_2 to 3 times a week,0,0,-1.0,2
+22,Male,1st Year,More than 8 hours,Yes,2 to 4 hours,3 to 5 times,2 to 3 times a week,No,Journaling,More than 8 hours_2 to 4 hours,3 to 5 times_2 to 3 times a week,0,0,-1.0,2
+18,Male,3rd Year,4 to 6 hours,No,4 to 6 hours,3 to 5 times,Daily,No,Short videos,4 to 6 hours_4 to 6 hours,3 to 5 times_Daily,1,1,-1.0,2
+21,Female,2nd Year,6 to 8 hours,No,More than 6 hours,Never,Once a week,Yes,Talking to someone,6 to 8 hours_More than 6 hours,Never_Once a week,0,1,-1.0,0
+18,Female,3rd Year,4 to 6 hours,No,2 to 4 hours,More than 5 times,Once a week,No,Talking to someone,4 to 6 hours_2 to 4 hours,More than 5 times_Once a week,1,0,-1.0,3
+21,Male,1st Year,4 to 6 hours,Yes,2 to 4 hours,3 to 5 times,Once a week,No,Journaling,4 to 6 hours_2 to 4 hours,3 to 5 times_Once a week,1,0,-1.0,2
+18,Male,3rd Year,4 to 6 hours,Yes,4 to 6 hours,3 to 5 times,Rarely or never,No,Talking to someone,4 to 6 hours_4 to 6 hours,3 to 5 times_Rarely or never,1,1,-1.0,2
+23,Female,3rd Year,4 to 6 hours,Yes,4 to 6 hours,Never,Rarely or never,No,Journaling,4 to 6 hours_4 to 6 hours,Never_Rarely or never,1,1,-1.0,0
+22,Prefer not to say,3rd Year,Less than 4 hours,No,4 to 6 hours,1 to 2 times,Once a week,No,Motivational text,Less than 4 hours_4 to 6 hours,1 to 2 times_Once a week,1,1,-1.0,1
+25,Female,3rd Year,4 to 6 hours,No,Less than 2 hours,Never,Rarely or never,No,Short videos,4 to 6 hours_Less than 2 hours,Never_Rarely or never,1,0,-1.0,0
+21,Male,3rd Year,6 to 8 hours,No,Less than 2 hours,1 to 2 times,Rarely or never,Yes,Motivational text,6 to 8 hours_Less than 2 hours,1 to 2 times_Rarely or never,0,0,-1.0,1
+25,Male,4th Year,4 to 6 hours,No,2 to 4 hours,1 to 2 times,Once a week,Yes,Talking to someone,4 to 6 hours_2 to 4 hours,1 to 2 times_Once a week,1,0,-1.0,1
+25,Male,2nd Year,4 to 6 hours,No,Less than 2 hours,3 to 5 times,Daily,No,Motivational text,4 to 6 hours_Less than 2 hours,3 to 5 times_Daily,1,0,-1.0,2
+25,Prefer not to say,4th Year,4 to 6 hours,Yes,More than 6 hours,Never,Rarely or never,Yes,Talking to someone,4 to 6 hours_More than 6 hours,Never_Rarely or never,1,1,-1.0,0
+24,Male,2nd Year,4 to 6 hours,Yes,4 to 6 hours,1 to 2 times,2 to 3 times a week,Yes,Journaling,4 to 6 hours_4 to 6 hours,1 to 2 times_2 to 3 times a week,1,1,-1.0,1
+20,Female,1st Year,6 to 8 hours,Yes,Less than 2 hours,3 to 5 times,Daily,No,Short videos,6 to 8 hours_Less than 2 hours,3 to 5 times_Daily,0,0,-1.0,2
+18,Male,1st Year,4 to 6 hours,No,More than 6 hours,Never,Once a week,Yes,Motivational text,4 to 6 hours_More than 6 hours,Never_Once a week,1,1,-1.0,0
+25,Female,2nd Year,6 to 8 hours,No,Less than 2 hours,More than 5 times,2 to 3 times a week,No,Journaling,6 to 8 hours_Less than 2 hours,More than 5 times_2 to 3 times a week,0,0,-1.0,3
+18,Female,4th Year,Less than 4 hours,No,Less than 2 hours,3 to 5 times,Daily,Yes,Journaling,Less than 4 hours_Less than 2 hours,3 to 5 times_Daily,1,0,-1.0,2
+25,Female,3rd Year,6 to 8 hours,No,More than 6 hours,Never,Once a week,Yes,Talking to someone,6 to 8 hours_More than 6 hours,Never_Once a week,0,1,-1.0,0
+21,Male,4th Year,6 to 8 hours,Yes,2 to 4 hours,1 to 2 times,Daily,Yes,Talking to someone,6 to 8 hours_2 to 4 hours,1 to 2 times_Daily,0,0,-1.0,1
+20,Male,3rd Year,6 to 8 hours,No,More than 6 hours,3 to 5 times,2 to 3 times a week,Yes,Short videos,6 to 8 hours_More than 6 hours,3 to 5 times_2 to 3 times a week,0,1,-1.0,2
+20,Male,2nd Year,Less than 4 hours,Yes,Less than 2 hours,Never,Daily,No,Motivational text,Less than 4 hours_Less than 2 hours,Never_Daily,1,0,-1.0,0
+23,Prefer not to say,1st Year,4 to 6 hours,No,2 to 4 hours,3 to 5 times,Rarely or never,Yes,Journaling,4 to 6 hours_2 to 4 hours,3 to 5 times_Rarely or never,1,0,-1.0,2
+24,Female,2nd Year,6 to 8 hours,No,Less than 2 hours,More than 5 times,Once a week,No,Talking to someone,6 to 8 hours_Less than 2 hours,More than 5 times_Once a week,0,0,-1.0,3
+23,Female,2nd Year,6 to 8 hours,No,2 to 4 hours,1 to 2 times,Rarely or never,Yes,Talking to someone,6 to 8 hours_2 to 4 hours,1 to 2 times_Rarely or never,0,0,-1.0,1
+23,Female,1st Year,6 to 8 hours,Yes,2 to 4 hours,More than 5 times,2 to 3 times a week,No,Motivational text,6 to 8 hours_2 to 4 hours,More than 5 times_2 to 3 times a week,0,0,-1.0,3
+23,Female,1st Year,4 to 6 hours,Yes,4 to 6 hours,1 to 2 times,2 to 3 times a week,No,Journaling,4 to 6 hours_4 to 6 hours,1 to 2 times_2 to 3 times a week,1,1,-1.0,1
+23,Male,3rd Year,4 to 6 hours,Yes,2 to 4 hours,Never,Once a week,No,Motivational text,4 to 6 hours_2 to 4 hours,Never_Once a week,1,0,-1.0,0
+23,Prefer not to say,3rd Year,4 to 6 hours,Yes,Less than 2 hours,More than 5 times,2 to 3 times a week,No,Talking to someone,4 to 6 hours_Less than 2 hours,More than 5 times_2 to 3 times a week,1,0,-1.0,3
+22,Male,4th Year,4 to 6 hours,No,4 to 6 hours,1 to 2 times,Rarely or never,Yes,Short videos,4 to 6 hours_4 to 6 hours,1 to 2 times_Rarely or never,1,1,-1.0,1
+20,Male,4th Year,4 to 6 hours,Yes,2 to 4 hours,More than 5 times,Once a week,No,Journaling,4 to 6 hours_2 to 4 hours,More than 5 times_Once a week,1,0,-1.0,3
+23,Female,3rd Year,6 to 8 hours,Yes,More than 6 hours,Never,2 to 3 times a week,No,Motivational text,6 to 8 hours_More than 6 hours,Never_2 to 3 times a week,0,1,-1.0,0
+25,Male,2nd Year,4 to 6 hours,No,More than 6 hours,3 to 5 times,Daily,Yes,Motivational text,4 to 6 hours_More than 6 hours,3 to 5 times_Daily,1,1,-1.0,2
+20,Male,3rd Year,Less than 4 hours,No,2 to 4 hours,1 to 2 times,Daily,No,Motivational text,Less than 4 hours_2 to 4 hours,1 to 2 times_Daily,1,0,-1.0,1
+20,Female,4th Year,4 to 6 hours,Yes,More than 6 hours,3 to 5 times,2 to 3 times a week,Yes,Motivational text,4 to 6 hours_More than 6 hours,3 to 5 times_2 to 3 times a week,1,1,-1.0,2
+19,Male,1st Year,4 to 6 hours,Yes,4 to 6 hours,1 to 2 times,2 to 3 times a week,Yes,Talking to someone,4 to 6 hours_4 to 6 hours,1 to 2 times_2 to 3 times a week,1,1,-1.0,1
+22,Female,2nd Year,6 to 8 hours,Yes,More than 6 hours,1 to 2 times,2 to 3 times a week,No,Journaling,6 to 8 hours_More than 6 hours,1 to 2 times_2 to 3 times a week,0,1,-1.0,1
+23,Male,4th Year,6 to 8 hours,Yes,4 to 6 hours,3 to 5 times,2 to 3 times a week,Yes,Short videos,6 to 8 hours_4 to 6 hours,3 to 5 times_2 to 3 times a week,0,1,-1.0,2
+18,Male,2nd Year,6 to 8 hours,Yes,2 to 4 hours,Never,2 to 3 times a week,No,Talking to someone,6 to 8 hours_2 to 4 hours,Never_2 to 3 times a week,0,0,-1.0,0
+21,Male,3rd Year,4 to 6 hours,No,More than 6 hours,1 to 2 times,Daily,Yes,Talking to someone,4 to 6 hours_More than 6 hours,1 to 2 times_Daily,1,1,-1.0,1
+24,Male,3rd Year,4 to 6 hours,No,2 to 4 hours,Never,Rarely or never,Yes,Motivational text,4 to 6 hours_2 to 4 hours,Never_Rarely or never,1,0,-1.0,0
+25,Female,1st Year,6 to 8 hours,No,2 to 4 hours,1 to 2 times,Once a week,Yes,Journaling,6 to 8 hours_2 to 4 hours,1 to 2 times_Once a week,0,0,-1.0,1
+18,Male,2nd Year,More than 8 hours,Yes,Less than 2 hours,3 to 5 times,2 to 3 times a week,No,Short videos,More than 8 hours_Less than 2 hours,3 to 5 times_2 to 3 times a week,0,0,-1.0,2
+22,Female,2nd Year,Less than 4 hours,No,4 to 6 hours,1 to 2 times,2 to 3 times a week,No,Motivational text,Less than 4 hours_4 to 6 hours,1 to 2 times_2 to 3 times a week,1,1,-1.0,1
+21,Female,1st Year,6 to 8 hours,Yes,4 to 6 hours,1 to 2 times,Once a week,No,Talking to someone,6 to 8 hours_4 to 6 hours,1 to 2 times_Once a week,0,1,-1.0,1
+22,Female,1st Year,4 to 6 hours,Yes,2 to 4 hours,3 to 5 times,Daily,No,Journaling,4 to 6 hours_2 to 4 hours,3 to 5 times_Daily,1,0,-1.0,2
+25,Prefer not to say,4th Year,6 to 8 hours,Yes,2 to 4 hours,3 to 5 times,Daily,No,Motivational text,6 to 8 hours_2 to 4 hours,3 to 5 times_Daily,0,0,-1.0,2
+20,Female,2nd Year,4 to 6 hours,No,2 to 4 hours,3 to 5 times,Daily,No,Talking to someone,4 to 6 hours_2 to 4 hours,3 to 5 times_Daily,1,0,-1.0,2
+21,Male,3rd Year,4 to 6 hours,No,2 to 4 hours,Never,Once a week,No,Short videos,4 to 6 hours_2 to 4 hours,Never_Once a week,1,0,-1.0,0
+20,Male,2nd Year,6 to 8 hours,No,2 to 4 hours,1 to 2 times,Once a week,No,Short videos,6 to 8 hours_2 to 4 hours,1 to 2 times_Once a week,0,0,-1.0,1
+25,Male,4th Year,4 to 6 hours,No,More than 6 hours,Never,Rarely or never,Yes,Talking to someone,4 to 6 hours_More than 6 hours,Never_Rarely or never,1,1,-1.0,0
+18,Female,2nd Year,4 to 6 hours,No,2 to 4 hours,More than 5 times,Once a week,No,Journaling,4 to 6 hours_2 to 4 hours,More than 5 times_Once a week,1,0,-1.0,3
+25,Male,2nd Year,Less than 4 hours,No,More than 6 hours,More than 5 times,Rarely or never,No,Motivational text,Less than 4 hours_More than 6 hours,More than 5 times_Rarely or never,1,1,-1.0,3
+18,Female,4th Year,6 to 8 hours,No,4 to 6 hours,Never,Once a week,Yes,Talking to someone,6 to 8 hours_4 to 6 hours,Never_Once a week,0,1,-1.0,0
+21,Female,4th Year,4 to 6 hours,Yes,4 to 6 hours,Never,Once a week,Yes,Talking to someone,4 to 6 hours_4 to 6 hours,Never_Once a week,1,1,-1.0,0
+21,Male,1st Year,6 to 8 hours,Yes,4 to 6 hours,Never,2 to 3 times a week,No,Journaling,6 to 8 hours_4 to 6 hours,Never_2 to 3 times a week,0,1,-1.0,0
+23,Female,4th Year,4 to 6 hours,No,More than 6 hours,Never,Rarely or never,Yes,Talking to someone,4 to 6 hours_More than 6 hours,Never_Rarely or never,1,1,-1.0,0
+22,Male,2nd Year,Less than 4 hours,No,More than 6 hours,1 to 2 times,Rarely or never,No,Talking to someone,Less than 4 hours_More than 6 hours,1 to 2 times_Rarely or never,1,1,-1.0,1
+23,Male,2nd Year,Less than 4 hours,Yes,2 to 4 hours,3 to 5 times,Once a week,No,Motivational text,Less than 4 hours_2 to 4 hours,3 to 5 times_Once a week,1,0,-1.0,2
+22,Female,1st Year,6 to 8 hours,Yes,More than 6 hours,3 to 5 times,Once a week,No,Motivational text,6 to 8 hours_More than 6 hours,3 to 5 times_Once a week,0,1,-1.0,2
+23,Female,1st Year,6 to 8 hours,No,4 to 6 hours,More than 5 times,Daily,No,Short videos,6 to 8 hours_4 to 6 hours,More than 5 times_Daily,0,1,-1.0,3
+20,Female,3rd Year,4 to 6 hours,No,4 to 6 hours,3 to 5 times,Rarely or never,No,Talking to someone,4 to 6 hours_4 to 6 hours,3 to 5 times_Rarely or never,1,1,-1.0,2
+21,Male,2nd Year,6 to 8 hours,Yes,Less than 2 hours,1 to 2 times,2 to 3 times a week,No,Short videos,6 to 8 hours_Less than 2 hours,1 to 2 times_2 to 3 times a week,0,0,-1.0,1
+18,Male,2nd Year,4 to 6 hours,No,2 to 4 hours,1 to 2 times,2 to 3 times a week,No,Journaling,4 to 6 hours_2 to 4 hours,1 to 2 times_2 to 3 times a week,1,0,-1.0,1
+22,Female,3rd Year,4 to 6 hours,No,4 to 6 hours,Never,Rarely or never,Yes,Journaling,4 to 6 hours_4 to 6 hours,Never_Rarely or never,1,1,-1.0,0
+25,Female,4th Year,4 to 6 hours,No,2 to 4 hours,Never,Once a week,Yes,Talking to someone,4 to 6 hours_2 to 4 hours,Never_Once a week,1,0,-1.0,0
+22,Female,1st Year,6 to 8 hours,Yes,2 to 4 hours,Never,Rarely or never,No,Motivational text,6 to 8 hours_2 to 4 hours,Never_Rarely or never,0,0,-1.0,0
+18,Male,3rd Year,4 to 6 hours,No,Less than 2 hours,Never,2 to 3 times a week,No,Motivational text,4 to 6 hours_Less than 2 hours,Never_2 to 3 times a week,1,0,-1.0,0
+23,Female,1st Year,Less than 4 hours,No,4 to 6 hours,Never,Rarely or never,Yes,Short videos,Less than 4 hours_4 to 6 hours,Never_Rarely or never,1,1,-1.0,0
+22,Male,4th Year,6 to 8 hours,Yes,2 to 4 hours,Never,2 to 3 times a week,No,Short videos,6 to 8 hours_2 to 4 hours,Never_2 to 3 times a week,0,0,-1.0,0
+24,Male,3rd Year,Less than 4 hours,Yes,Less than 2 hours,More than 5 times,2 to 3 times a week,Yes,Journaling,Less than 4 hours_Less than 2 hours,More than 5 times_2 to 3 times a week,1,0,-1.0,3
+20,Prefer not to say,4th Year,6 to 8 hours,Yes,Less than 2 hours,3 to 5 times,Once a week,No,Short videos,6 to 8 hours_Less than 2 hours,3 to 5 times_Once a week,0,0,-1.0,2
+21,Male,1st Year,4 to 6 hours,No,More than 6 hours,3 to 5 times,2 to 3 times a week,No,Short videos,4 to 6 hours_More than 6 hours,3 to 5 times_2 to 3 times a week,1,1,-1.0,2
+18,Prefer not to say,1st Year,Less than 4 hours,No,4 to 6 hours,Never,Rarely or never,Yes,Talking to someone,Less than 4 hours_4 to 6 hours,Never_Rarely or never,1,1,-1.0,0
+21,Male,2nd Year,More than 8 hours,Yes,Less than 2 hours,More than 5 times,2 to 3 times a week,No,Motivational text,More than 8 hours_Less than 2 hours,More than 5 times_2 to 3 times a week,0,0,-1.0,3

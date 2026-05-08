@@ -1,0 +1,40 @@
+[
+  {
+    "case_type": "high_risk",
+    "index": 0,
+    "probability": 0.9897535713171017,
+    "top_features": [
+      {
+        "feature": "Help-seeking behavior",
+        "shap_value": 0.5375764087658758
+      },
+      {
+        "feature": "Help-seeking behavior",
+        "shap_value": 0.5315557422616927
+      },
+      {
+        "feature": "Physical activity",
+        "shap_value": 0.4318463277110634
+      }
+    ]
+  },
+  {
+    "case_type": "borderline",
+    "index": 47,
+    "probability": 0.4962938889196805,
+    "top_features": [
+      {
+        "feature": "Social interaction",
+        "shap_value": -0.31744215423008443
+      },
+      {
+        "feature": "Screen time",
+        "shap_value": 0.3155648706081895
+      },
+      {
+        "feature": "Sleep duration",
+        "shap_value": -0.20282155328493842
+      }
+    ]
+  }
+]

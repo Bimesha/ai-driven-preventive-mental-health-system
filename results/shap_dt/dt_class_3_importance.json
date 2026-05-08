@@ -1,0 +1,92 @@
+[
+  {
+    "feature": "Help-seeking behavior",
+    "importance": 0.1587291757443044,
+    "shap_value": 0.00023883164697531905,
+    "direction": "positive",
+    "class": "Critical",
+    "class_label": 3,
+    "rank": 1
+  },
+  {
+    "feature": "Meal regularity",
+    "importance": 0.07300298554680194,
+    "shap_value": -0.010031665534067704,
+    "direction": "negative",
+    "class": "Critical",
+    "class_label": 3,
+    "rank": 2
+  },
+  {
+    "feature": "Physical activity",
+    "importance": 0.06791162258308549,
+    "shap_value": 0.017339624174454584,
+    "direction": "positive",
+    "class": "Critical",
+    "class_label": 3,
+    "rank": 3
+  },
+  {
+    "feature": "Sleep duration",
+    "importance": 0.05391061452703347,
+    "shap_value": 0.0011102896093300217,
+    "direction": "positive",
+    "class": "Critical",
+    "class_label": 3,
+    "rank": 4
+  },
+  {
+    "feature": "Age",
+    "importance": 0.041241909184581746,
+    "shap_value": 0.01145637386636434,
+    "direction": "positive",
+    "class": "Critical",
+    "class_label": 3,
+    "rank": 5
+  },
+  {
+    "feature": "Sleep duration",
+    "importance": 0.0310394946376467,
+    "shap_value": 0.00870100865549471,
+    "direction": "positive",
+    "class": "Critical",
+    "class_label": 3,
+    "rank": 6
+  },
+  {
+    "feature": "Screen time",
+    "importance": 0.023497367402245454,
+    "shap_value": 0.003002847017481158,
+    "direction": "positive",
+    "class": "Critical",
+    "class_label": 3,
+    "rank": 7
+  },
+  {
+    "feature": "cat__Preferred_Support_Talking to someone",
+    "importance": 0.020254445906471248,
+    "shap_value": 0.0027421553634239854,
+    "direction": "positive",
+    "class": "Critical",
+    "class_label": 3,
+    "rank": 8
+  },
+  {
+    "feature": "cat__Preferred_Support_Journaling",
+    "importance": 0.01905046256676421,
+    "shap_value": -0.0018968536993673893,
+    "direction": "negative",
+    "class": "Critical",
+    "class_label": 3,
+    "rank": 9
+  },
+  {
+    "feature": "Screen time",
+    "importance": 0.017729088593204843,
+    "shap_value": -0.010963587320509902,
+    "direction": "negative",
+    "class": "Critical",
+    "class_label": 3,
+    "rank": 10
+  }
+]

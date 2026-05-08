@@ -1,0 +1,144 @@
+{
+  "project_info": {
+    "project_name": "AI-Driven Preventive Mental Health System",
+    "timestamp": "2026-04-30T07:54:05.971921",
+    "dataset": "University Students Mental Health",
+    "location": "Sri Lanka",
+    "total_samples": 500
+  },
+  "dataset_info": {
+    "binary_samples": 500,
+    "multiclass_samples": 500,
+    "features_original": 16,
+    "features_processed": 70,
+    "feature_names": [
+      "cat__Gender_Female",
+      "cat__Gender_Male",
+      "cat__Gender_Prefer not to say",
+      "cat__Year_of_Study_1st Year",
+      "cat__Year_of_Study_2nd Year",
+      "cat__Year_of_Study_3rd Year",
+      "cat__Year_of_Study_4th Year",
+      "cat__Sleep_Duration_4 to 6 hours",
+      "cat__Sleep_Duration_6 to 8 hours",
+      "cat__Sleep_Duration_Less than 4 hours",
+      "cat__Sleep_Duration_More than 8 hours",
+      "cat__Meal_Regularity_No",
+      "cat__Meal_Regularity_Yes",
+      "cat__Screen_Time_2 to 4 hours",
+      "cat__Screen_Time_4 to 6 hours",
+      "cat__Screen_Time_Less than 2 hours",
+      "cat__Screen_Time_More than 6 hours",
+      "cat__Physical_Activity_1 to 2 times",
+      "cat__Physical_Activity_3 to 5 times",
+      "cat__Physical_Activity_More than 5 times"
+    ]
+  },
+  "preprocessing": {
+    "preprocessor": "ColumnTransformer with OneHotEncoder + StandardScaler",
+    "imbalance_handling": "SMOTE",
+    "train_test_split": "80/20 stratified"
+  },
+  "binary_classification": {
+    "best_model": "Logistic Regression",
+    "best_accuracy": 0.84,
+    "best_f1": 0.8873239436619719,
+    "hybrid_model": "Logistic Regression + SVM",
+    "all_models": {
+      "Logistic Regression": {
+        "accuracy": 0.84,
+        "precision": 0.9,
+        "recall": 0.875,
+        "f1": 0.8873239436619719,
+        "roc_auc": 0.9077380952380952
+      },
+      "Random Forest": {
+        "accuracy": 0.77,
+        "precision": 0.8266666666666667,
+        "recall": 0.8611111111111112,
+        "f1": 0.8435374149659863,
+        "roc_auc": 0.8588789682539683
+      },
+      "Support Vector Machine": {
+        "accuracy": 0.81,
+        "precision": 0.8533333333333334,
+        "recall": 0.8888888888888888,
+        "f1": 0.8707482993197277,
+        "roc_auc": 0.8888888888888888
+      },
+      "Decision Tree": {
+        "accuracy": 0.78,
+        "precision": 0.8289473684210527,
+        "recall": 0.875,
+        "f1": 0.8513513513513513,
+        "roc_auc": 0.7053571428571428
+      },
+      "Gradient Boosting": {
+        "accuracy": 0.77,
+        "precision": 0.8024691358024691,
+        "recall": 0.9027777777777778,
+        "f1": 0.8496732026143791,
+        "roc_auc": 0.8819444444444444
+      }
+    }
+  },
+  "multiclass_classification": {
+    "best_model": "Decision Tree",
+    "best_accuracy": 0.6527777777777778,
+    "best_f1_macro": 0.544899544899545,
+    "hybrid_model": "Decision Tree + Random Forest",
+    "all_models": {
+      "Logistic Regression": {
+        "accuracy": 0.6111111111111112,
+        "precision_macro": 0.4795088566827697,
+        "recall_macro": 0.4959473150962513,
+        "f1_macro": 0.4825483599663583,
+        "f1_weighted": 0.6292723810858798
+      },
+      "Random Forest": {
+        "accuracy": 0.6388888888888888,
+        "precision_macro": 0.5448232323232324,
+        "recall_macro": 0.4581785432849263,
+        "f1_macro": 0.46705653021442495,
+        "f1_weighted": 0.6300844704353475
+      },
+      "Support Vector Machine": {
+        "accuracy": 0.6111111111111112,
+        "precision_macro": 0.3664302600472813,
+        "recall_macro": 0.40346729708431833,
+        "f1_macro": 0.38230327592029717,
+        "f1_weighted": 0.5952380952380951
+      },
+      "Decision Tree": {
+        "accuracy": 0.6527777777777778,
+        "precision_macro": 0.577020202020202,
+        "recall_macro": 0.5400765507148486,
+        "f1_macro": 0.544899544899545,
+        "f1_weighted": 0.6540959040959042
+      },
+      "Gradient Boosting": {
+        "accuracy": 0.625,
+        "precision_macro": 0.5379278445883441,
+        "recall_macro": 0.45108634470336595,
+        "f1_macro": 0.4594745238232523,
+        "f1_weighted": 0.619165913881361
+      }
+    }
+  },
+  "model_files": {
+    "binary_models": [
+      "binary_logistic_regression.pkl",
+      "binary_random_forest.pkl",
+      "binary_support_vector_machine.pkl",
+      "binary_decision_tree.pkl",
+      "binary_gradient_boosting.pkl"
+    ],
+    "multiclass_models": [
+      "multiclass_logistic_regression.pkl",
+      "multiclass_random_forest.pkl",
+      "multiclass_support_vector_machine.pkl",
+      "multiclass_decision_tree.pkl",
+      "multiclass_gradient_boosting.pkl"
+    ]
+  }
+}

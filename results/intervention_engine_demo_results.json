@@ -1,0 +1,361 @@
+{
+  "case_low_preventive": {
+    "timestamp": "2026-04-21T06:33:20.126225",
+    "student_profile": {
+      "Age": 21,
+      "Gender": "Female",
+      "Year_of_Study": "2nd Year",
+      "Sleep_Duration": "6 to 8 hours",
+      "Meal_Regularity": "Yes",
+      "Screen_Time": "2 to 4 hours",
+      "Physical_Activity": "3 to 5 times",
+      "Social_Interaction": "Daily",
+      "Help_Seeking": "Yes",
+      "Preferred_Support": "Journaling"
+    },
+    "binary_classification": {
+      "prediction": 0,
+      "label": "Not-At-Risk",
+      "probability": 0.45474897370440576,
+      "confidence": "Low"
+    },
+    "multiclass_classification": {
+      "prediction": 0,
+      "label": "Not-At-Risk",
+      "severity": "Low",
+      "probability": 0.5452510262955943,
+      "confidence": "Low"
+    },
+    "risk_band": "Elevated",
+    "interventions": [
+      "Maintain your current routine by protecting sleep, regular meals, movement, and at least one meaningful social interaction during the week.",
+      "Do a short weekly self-check on stress, sleep, and workload so early warning signs are noticed before they build up."
+    ],
+    "detailed_interventions": [
+      {
+        "rule_id": "low_maintain_routine",
+        "category": "prevention",
+        "priority": 1,
+        "title": "Maintain protective daily habits",
+        "message": "Maintain your current routine by protecting sleep, regular meals, movement, and at least one meaningful social interaction during the week.",
+        "why": "Even when the model predicts low current risk, consistent routines help prevent deterioration during busy academic periods.",
+        "support_channel_tip": "A 3-line weekly journal can help you notice small changes in mood and routine."
+      },
+      {
+        "rule_id": "low_maintain_routine",
+        "category": "prevention",
+        "priority": 1,
+        "title": "Maintain protective daily habits",
+        "message": "Do a short weekly self-check on stress, sleep, and workload so early warning signs are noticed before they build up.",
+        "why": "Even when the model predicts low current risk, consistent routines help prevent deterioration during busy academic periods.",
+        "support_channel_tip": "A 3-line weekly journal can help you notice small changes in mood and routine."
+      }
+    ],
+    "explanation": {
+      "risk_factors": [],
+      "protective_factors": [
+        "More stable sleep duration (6 to 8 hours)",
+        "Lower screen exposure (2 to 4 hours)",
+        "Better physical activity pattern (3 to 5 times)",
+        "More regular social interaction (Daily)",
+        "Regular meal pattern",
+        "Open to seeking support"
+      ],
+      "recommendation_focus": []
+    },
+    "summary": "The student is currently predicted as not at risk, with preventive suggestions recommended to maintain healthy routines."
+  },
+  "case_low_with_warnings": {
+    "timestamp": "2026-04-21T06:33:20.177874",
+    "student_profile": {
+      "Age": 22,
+      "Gender": "Male",
+      "Year_of_Study": "3rd Year",
+      "Sleep_Duration": "4 to 6 hours",
+      "Meal_Regularity": "Yes",
+      "Screen_Time": "4 to 6 hours",
+      "Physical_Activity": "1 to 2 times",
+      "Social_Interaction": "2 to 3 times a week",
+      "Help_Seeking": "No",
+      "Preferred_Support": "Short videos"
+    },
+    "binary_classification": {
+      "prediction": 0,
+      "label": "Not-At-Risk",
+      "probability": 0.43576900008023206,
+      "confidence": "Low"
+    },
+    "multiclass_classification": {
+      "prediction": 0,
+      "label": "Not-At-Risk",
+      "severity": "Low",
+      "probability": 0.5642309999197679,
+      "confidence": "Low"
+    },
+    "risk_band": "Elevated",
+    "interventions": [
+      "Maintain your current routine by protecting sleep, regular meals, movement, and at least one meaningful social interaction during the week.",
+      "Do a short weekly self-check on stress, sleep, and workload so early warning signs are noticed before they build up.",
+      "Try a light digital wind-down routine at night: stop non-essential screen use 30 to 60 minutes before sleep and keep a more regular bedtime."
+    ],
+    "detailed_interventions": [
+      {
+        "rule_id": "low_maintain_routine",
+        "category": "prevention",
+        "priority": 1,
+        "title": "Maintain protective daily habits",
+        "message": "Maintain your current routine by protecting sleep, regular meals, movement, and at least one meaningful social interaction during the week.",
+        "why": "Even when the model predicts low current risk, consistent routines help prevent deterioration during busy academic periods.",
+        "support_channel_tip": "Short evidence-based wellness videos may help you stay engaged with healthy habits."
+      },
+      {
+        "rule_id": "low_maintain_routine",
+        "category": "prevention",
+        "priority": 1,
+        "title": "Maintain protective daily habits",
+        "message": "Do a short weekly self-check on stress, sleep, and workload so early warning signs are noticed before they build up.",
+        "why": "Even when the model predicts low current risk, consistent routines help prevent deterioration during busy academic periods.",
+        "support_channel_tip": "Short evidence-based wellness videos may help you stay engaged with healthy habits."
+      },
+      {
+        "rule_id": "low_sleep_screen_prevention",
+        "category": "sleep",
+        "priority": 2,
+        "title": "Preventive sleep and screen reset",
+        "message": "Try a light digital wind-down routine at night: stop non-essential screen use 30 to 60 minutes before sleep and keep a more regular bedtime.",
+        "why": "Poor sleep combined with high screen time is a common early warning pattern even when overall predicted risk is still low.",
+        "support_channel_tip": "A short sleep-hygiene video may be more engaging than text-based advice for this goal."
+      }
+    ],
+    "explanation": {
+      "risk_factors": [
+        "Short sleep duration (4 to 6 hours)",
+        "High screen exposure (4 to 6 hours)",
+        "Low physical activity (1 to 2 times)",
+        "Not currently seeking support"
+      ],
+      "protective_factors": [
+        "More regular social interaction (2 to 3 times a week)",
+        "Regular meal pattern"
+      ],
+      "recommendation_focus": [
+        "sleep regulation",
+        "screen-time management",
+        "activity and social routine",
+        "support seeking"
+      ]
+    },
+    "summary": "The student is currently predicted as not at risk. Preventive well-being guidance is still suggested, especially around: Short sleep duration (4 to 6 hours), High screen exposure (4 to 6 hours), Low physical activity (1 to 2 times)."
+  },
+  "case_high_support_needed": {
+    "timestamp": "2026-04-21T06:33:20.249531",
+    "student_profile": {
+      "Age": 23,
+      "Gender": "Female",
+      "Year_of_Study": "4th Year",
+      "Sleep_Duration": "Less than 4 hours",
+      "Meal_Regularity": "No",
+      "Screen_Time": "More than 6 hours",
+      "Physical_Activity": "Never",
+      "Social_Interaction": "Rarely or never",
+      "Help_Seeking": "No",
+      "Preferred_Support": "Talking to someone"
+    },
+    "binary_classification": {
+      "prediction": 1,
+      "label": "At-Risk",
+      "probability": 0.9900960609087971,
+      "confidence": "High"
+    },
+    "multiclass_classification": {
+      "prediction": 3,
+      "label": "At-Risk",
+      "severity": "Critical",
+      "probability": 5.0,
+      "confidence": "High"
+    },
+    "risk_band": "Very High",
+    "interventions": [
+      "If you feel unsafe, unable to cope, or at risk of harming yourself, contact emergency services or an immediate crisis support resource right away and do not stay alone.",
+      "Urgent support is recommended. Contact a university counselor, mental-health professional, or another trusted responsible adult as soon as possible.",
+      "Do not try to handle this alone. Tell someone you trust today and ask them to stay involved while you seek support.",
+      "Protect tonight's sleep as a priority by reducing stimulation, stopping non-essential late-night activity, and asking for help with tasks if needed.",
+      "If severe sleep disruption has continued for several days, discuss it with a counselor, doctor, or other qualified support person.",
+      "Avoid managing everything alone. Ask one trusted person to check in with you regularly over the next few days.",
+      "Cut non-essential screen exposure for the next few days and replace part of that time with rest, light movement, or direct contact with a trusted person.",
+      "Keep the goal very small at first: stand up, stretch, or walk briefly once or twice a day rather than aiming for a full workout."
+    ],
+    "detailed_interventions": [
+      {
+        "rule_id": "critical_crisis_guidance",
+        "category": "crisis",
+        "priority": 0,
+        "title": "Immediate crisis guidance",
+        "message": "If you feel unsafe, unable to cope, or at risk of harming yourself, contact emergency services or an immediate crisis support resource right away and do not stay alone.",
+        "why": "When critical-risk students are not currently seeking help, the response should clearly emphasize immediate escalation pathways.",
+        "support_channel_tip": "Ask the first trusted person you reach to help you connect with urgent professional support immediately."
+      },
+      {
+        "rule_id": "critical_urgent_support",
+        "category": "urgent_support",
+        "priority": 1,
+        "title": "Urgent support and safety planning",
+        "message": "Urgent support is recommended. Contact a university counselor, mental-health professional, or another trusted responsible adult as soon as possible.",
+        "why": "Critical-risk students require urgent human support, close follow-up, and clear escalation guidance.",
+        "support_channel_tip": "Use your preferred support style immediately by contacting someone directly today."
+      },
+      {
+        "rule_id": "critical_urgent_support",
+        "category": "urgent_support",
+        "priority": 1,
+        "title": "Urgent support and safety planning",
+        "message": "Do not try to handle this alone. Tell someone you trust today and ask them to stay involved while you seek support.",
+        "why": "Critical-risk students require urgent human support, close follow-up, and clear escalation guidance.",
+        "support_channel_tip": "Use your preferred support style immediately by contacting someone directly today."
+      },
+      {
+        "rule_id": "high_sleep_urgent",
+        "category": "sleep",
+        "priority": 1,
+        "title": "Urgent sleep protection",
+        "message": "Protect tonight's sleep as a priority by reducing stimulation, stopping non-essential late-night activity, and asking for help with tasks if needed.",
+        "why": "Sleeping less than 4 hours regularly can strongly affect mood regulation, academic functioning, and overall resilience.",
+        "support_channel_tip": "Tell one trusted person that your sleep has been poor so they can support changes in routine and workload."
+      },
+      {
+        "rule_id": "high_sleep_urgent",
+        "category": "sleep",
+        "priority": 1,
+        "title": "Urgent sleep protection",
+        "message": "If severe sleep disruption has continued for several days, discuss it with a counselor, doctor, or other qualified support person.",
+        "why": "Sleeping less than 4 hours regularly can strongly affect mood regulation, academic functioning, and overall resilience.",
+        "support_channel_tip": "Tell one trusted person that your sleep has been poor so they can support changes in routine and workload."
+      },
+      {
+        "rule_id": "high_isolation_risk",
+        "category": "social_connection",
+        "priority": 2,
+        "title": "Reduce isolation risk",
+        "message": "Avoid managing everything alone. Ask one trusted person to check in with you regularly over the next few days.",
+        "why": "Severe isolation can make distress harder to manage and may reduce the chance of help-seeking.",
+        "support_channel_tip": "This support preference is a good fit here\u2014try using it directly rather than postponing contact."
+      },
+      {
+        "rule_id": "high_screen_overload",
+        "category": "screen_time",
+        "priority": 2,
+        "title": "Reduce severe screen overload",
+        "message": "Cut non-essential screen exposure for the next few days and replace part of that time with rest, light movement, or direct contact with a trusted person.",
+        "why": "Very high screen time may reflect avoidance, disrupted rest, or cognitive overload.",
+        "support_channel_tip": "Ask someone close to you to help you stay accountable for reducing late-night or stress-driven screen use."
+      },
+      {
+        "rule_id": "high_inactivity_concern",
+        "category": "physical_activity",
+        "priority": 3,
+        "title": "Address complete inactivity",
+        "message": "Keep the goal very small at first: stand up, stretch, or walk briefly once or twice a day rather than aiming for a full workout.",
+        "why": "Complete inactivity may signal low energy, demotivation, or significant stress burden.",
+        "support_channel_tip": "Doing a short walk with a friend can feel easier than trying to restart activity alone."
+      }
+    ],
+    "explanation": {
+      "risk_factors": [
+        "Short sleep duration (Less than 4 hours)",
+        "High screen exposure (More than 6 hours)",
+        "Low physical activity (Never)",
+        "Lower social interaction (Rarely or never)",
+        "Irregular meal pattern",
+        "Not currently seeking support"
+      ],
+      "protective_factors": [],
+      "recommendation_focus": [
+        "sleep regulation",
+        "screen-time management",
+        "activity and social routine",
+        "meal regularity",
+        "support seeking"
+      ]
+    },
+    "summary": "The student is predicted as at risk with critical severity. Immediate help-seeking and urgent follow-up are strongly recommended, especially because of: Short sleep duration (Less than 4 hours), High screen exposure (More than 6 hours), Low physical activity (Never)."
+  },
+  "case_moderate_or_high": {
+    "timestamp": "2026-04-21T06:33:20.319061",
+    "student_profile": {
+      "Age": 20,
+      "Gender": "Prefer not to say",
+      "Year_of_Study": "1st Year",
+      "Sleep_Duration": "4 to 6 hours",
+      "Meal_Regularity": "No",
+      "Screen_Time": "More than 6 hours",
+      "Physical_Activity": "1 to 2 times",
+      "Social_Interaction": "Once a week",
+      "Help_Seeking": "Yes",
+      "Preferred_Support": "Motivational text"
+    },
+    "binary_classification": {
+      "prediction": 1,
+      "label": "At-Risk",
+      "probability": 0.9978469221334528,
+      "confidence": "High"
+    },
+    "multiclass_classification": {
+      "prediction": 3,
+      "label": "At-Risk",
+      "severity": "Critical",
+      "probability": 9.0,
+      "confidence": "High"
+    },
+    "risk_band": "Very High",
+    "interventions": [
+      "Urgent support is recommended. Contact a university counselor, mental-health professional, or another trusted responsible adult as soon as possible.",
+      "Do not try to handle this alone. Tell someone you trust today and ask them to stay involved while you seek support.",
+      "Cut non-essential screen exposure for the next few days and replace part of that time with rest, light movement, or direct contact with a trusted person."
+    ],
+    "detailed_interventions": [
+      {
+        "rule_id": "critical_urgent_support",
+        "category": "urgent_support",
+        "priority": 1,
+        "title": "Urgent support and safety planning",
+        "message": "Urgent support is recommended. Contact a university counselor, mental-health professional, or another trusted responsible adult as soon as possible.",
+        "why": "Critical-risk students require urgent human support, close follow-up, and clear escalation guidance."
+      },
+      {
+        "rule_id": "critical_urgent_support",
+        "category": "urgent_support",
+        "priority": 1,
+        "title": "Urgent support and safety planning",
+        "message": "Do not try to handle this alone. Tell someone you trust today and ask them to stay involved while you seek support.",
+        "why": "Critical-risk students require urgent human support, close follow-up, and clear escalation guidance."
+      },
+      {
+        "rule_id": "high_screen_overload",
+        "category": "screen_time",
+        "priority": 2,
+        "title": "Reduce severe screen overload",
+        "message": "Cut non-essential screen exposure for the next few days and replace part of that time with rest, light movement, or direct contact with a trusted person.",
+        "why": "Very high screen time may reflect avoidance, disrupted rest, or cognitive overload."
+      }
+    ],
+    "explanation": {
+      "risk_factors": [
+        "Short sleep duration (4 to 6 hours)",
+        "High screen exposure (More than 6 hours)",
+        "Low physical activity (1 to 2 times)",
+        "Lower social interaction (Once a week)",
+        "Irregular meal pattern"
+      ],
+      "protective_factors": [
+        "Open to seeking support"
+      ],
+      "recommendation_focus": [
+        "sleep regulation",
+        "screen-time management",
+        "activity and social routine",
+        "meal regularity"
+      ]
+    },
+    "summary": "The student is predicted as at risk with critical severity. Immediate help-seeking and urgent follow-up are strongly recommended, especially because of: Short sleep duration (4 to 6 hours), High screen exposure (More than 6 hours), Low physical activity (1 to 2 times)."
+  }
+}

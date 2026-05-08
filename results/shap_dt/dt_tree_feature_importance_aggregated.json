@@ -1,0 +1,54 @@
+[
+  {
+    "feature":"Help-seeking behavior",
+    "importance":0.1964054819
+  },
+  {
+    "feature":"Screen time",
+    "importance":0.1839859675
+  },
+  {
+    "feature":"Age",
+    "importance":0.1279866813
+  },
+  {
+    "feature":"Meal regularity",
+    "importance":0.109764825
+  },
+  {
+    "feature":"Physical activity",
+    "importance":0.096245771
+  },
+  {
+    "feature":"Sleep duration",
+    "importance":0.075734247
+  },
+  {
+    "feature":"Social interaction",
+    "importance":0.0615320388
+  },
+  {
+    "feature":"cat__Preferred_Support_Journaling",
+    "importance":0.0479800842
+  },
+  {
+    "feature":"Year of study",
+    "importance":0.0395130105
+  },
+  {
+    "feature":"cat__Preferred_Support_Talking to someone",
+    "importance":0.0256675039
+  },
+  {
+    "feature":"Gender",
+    "importance":0.0189565856
+  },
+  {
+    "feature":"cat__Preferred_Support_Short videos",
+    "importance":0.0162278032
+  },
+  {
+    "feature":"cat__Preferred_Support_Motivational text",
+    "importance":0.0
+  }
+]

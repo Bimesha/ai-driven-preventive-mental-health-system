@@ -1,0 +1,92 @@
+[
+  {
+    "feature": "Help-seeking behavior",
+    "importance": 0.053027946713599665,
+    "shap_value": -0.012480577127688826,
+    "direction": "negative",
+    "class": "High",
+    "class_label": 2,
+    "rank": 1
+  },
+  {
+    "feature": "Physical activity",
+    "importance": 0.023000403293909007,
+    "shap_value": -0.005270954853510507,
+    "direction": "negative",
+    "class": "High",
+    "class_label": 2,
+    "rank": 2
+  },
+  {
+    "feature": "Screen time",
+    "importance": 0.02044144731974045,
+    "shap_value": -0.004462251570980246,
+    "direction": "negative",
+    "class": "High",
+    "class_label": 2,
+    "rank": 3
+  },
+  {
+    "feature": "Sleep duration",
+    "importance": 0.018860843893565075,
+    "shap_value": -0.003149225058200072,
+    "direction": "negative",
+    "class": "High",
+    "class_label": 2,
+    "rank": 4
+  },
+  {
+    "feature": "Meal regularity",
+    "importance": 0.01643965595416577,
+    "shap_value": 0.0010145396755302366,
+    "direction": "positive",
+    "class": "High",
+    "class_label": 2,
+    "rank": 5
+  },
+  {
+    "feature": "Social interaction",
+    "importance": 0.010008559232549669,
+    "shap_value": 0.0027590248335971094,
+    "direction": "positive",
+    "class": "High",
+    "class_label": 2,
+    "rank": 6
+  },
+  {
+    "feature": "Age",
+    "importance": 0.007960674701637246,
+    "shap_value": -0.001768135807596774,
+    "direction": "negative",
+    "class": "High",
+    "class_label": 2,
+    "rank": 7
+  },
+  {
+    "feature": "Sleep duration",
+    "importance": 0.006998435005139213,
+    "shap_value": -0.0005709566465695137,
+    "direction": "negative",
+    "class": "High",
+    "class_label": 2,
+    "rank": 8
+  },
+  {
+    "feature": "Screen time",
+    "importance": 0.0069371192831558645,
+    "shap_value": 0.00029870891303818083,
+    "direction": "positive",
+    "class": "High",
+    "class_label": 2,
+    "rank": 9
+  },
+  {
+    "feature": "Gender",
+    "importance": 0.004267485057321419,
+    "shap_value": -0.0006788422831385745,
+    "direction": "negative",
+    "class": "High",
+    "class_label": 2,
+    "rank": 10
+  }
+]

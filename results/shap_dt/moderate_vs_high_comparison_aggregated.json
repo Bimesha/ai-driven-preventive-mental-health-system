@@ -1,0 +1,72 @@
+[
+  {
+    "feature": "Help-seeking behavior",
+    "moderate_shap": 0.006120872740356779,
+    "high_shap": -0.006240288563844413,
+    "difference": -0.012361161304201191,
+    "interpretation": "More important for Moderate risk"
+  },
+  {
+    "feature": "Age",
+    "moderate_shap": -0.009688238058767555,
+    "high_shap": -0.001768135807596774,
+    "difference": 0.00792010225117078,
+    "interpretation": "More important for High risk"
+  },
+  {
+    "feature": "Meal regularity",
+    "moderate_shap": 0.00450856292926873,
+    "high_shap": 0.0005072698377651183,
+    "difference": -0.004001293091503612,
+    "interpretation": "More important for Moderate risk"
+  },
+  {
+    "feature": "cat__Preferred_Support_Short videos",
+    "moderate_shap": -0.0029390482146579716,
+    "high_shap": 0.0,
+    "difference": 0.0029390482146579716,
+    "interpretation": "More important for High risk"
+  },
+  {
+    "feature": "cat__Preferred_Support_Journaling",
+    "moderate_shap": 0.002218882006011797,
+    "high_shap": -0.0003220283066444093,
+    "difference": -0.0025409103126562064,
+    "interpretation": "More important for Moderate risk"
+  },
+  {
+    "feature": "cat__Preferred_Support_Talking to someone",
+    "moderate_shap": -0.002564423071350212,
+    "high_shap": -0.0001777322920737774,
+    "difference": 0.0023866907792764345,
+    "interpretation": "More important for High risk"
+  },
+  {
+    "feature": "Physical activity",
+    "moderate_shap": -0.002413733864188813,
+    "high_shap": -0.0010541909707021014,
+    "difference": 0.0013595428934867117,
+    "interpretation": "More important for High risk"
+  },
+  {
+    "feature": "Screen time",
+    "moderate_shap": 0.0003858753285683336,
+    "high_shap": -0.00028224108773707165,
+    "difference": -0.0006681164163054053,
+    "interpretation": "More important for Moderate risk"
+  },
+  {
+    "feature": "Year of study",
+    "moderate_shap": 0.00048080863234391084,
+    "high_shap": -9.386636427032784e-05,
+    "difference": -0.0005746749966142387,
+    "interpretation": "More important for Moderate risk"
+  },
+  {
+    "feature": "Sleep duration",
+    "moderate_shap": -0.0008701595085793162,
+    "high_shap": -0.0005314545292527979,
+    "difference": 0.00033870497932651816,
+    "interpretation": "More important for High risk"
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "created_date": "2026-04-30T07:48:06.421854",
+  "total_samples": 500,
+  "labeling_logic": {
+    "binary": "AtRisk = 1 if ANY subscale is Moderate, Severe, or Extremely Severe",
+    "multi_class": {
+      "0": "Not-At-Risk",
+      "1": "Moderate (max severity = Moderate)",
+      "2": "High (max severity = Severe)",
+      "3": "Critical (max severity = Extremely Severe)"
+    },
+    "dass_scoring": "Raw scores (0-21) doubled to 0-42 scale",
+    "dass_grouping": "Depression: items 1-7, Anxiety: items 8-14, Stress: items 15-21"
+  },
+  "class_distribution": {
+    "binary": {
+      "1": 359,
+      "0": 141
+    },
+    "multi_class": {
+      "Critical": 234,
+      "Not-At-Risk": 141,
+      "Moderate": 91,
+      "High": 34
+    },
+    "multi_class_numeric": {
+      "3": 234,
+      "0": 141,
+      "1": 91,
+      "2": 34
+    }
+  }
+}

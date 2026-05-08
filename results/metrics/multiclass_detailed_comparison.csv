@@ -1,0 +1,6 @@
+Model,Accuracy,Precision (Macro),Recall (Macro),F1-Score (Macro),F1-Score (Weighted),ROC-AUC (Macro)
+Logistic Regression,0.6111,0.4795,0.4959,0.4825,0.6293,0.7103
+Random Forest,0.6389,0.5448,0.4582,0.4671,0.6301,0.7651
+Support Vector Machine,0.6111,0.3664,0.4035,0.3823,0.5952,0.7356
+Decision Tree,0.6528,0.5770,0.5401,0.5449,0.6541,0.6581
+Gradient Boosting,0.6250,0.5379,0.4511,0.4595,0.6192,0.7544

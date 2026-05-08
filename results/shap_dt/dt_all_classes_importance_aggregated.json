@@ -1,0 +1,272 @@
+[
+  {
+    "rank": 1,
+    "feature": "Help-seeking behavior",
+    "importance": 0.11684657492524508,
+    "mean_shap": 0.006120872740356779,
+    "direction": "positive",
+    "class": "Moderate",
+    "class_label": 1
+  },
+  {
+    "rank": 2,
+    "feature": "Screen time",
+    "importance": 0.08227571412649012,
+    "mean_shap": 0.0003858753285683336,
+    "direction": "positive",
+    "class": "Moderate",
+    "class_label": 1
+  },
+  {
+    "rank": 3,
+    "feature": "Sleep duration",
+    "importance": 0.06363078527097464,
+    "mean_shap": -0.0008701595085793162,
+    "direction": "negative",
+    "class": "Moderate",
+    "class_label": 1
+  },
+  {
+    "rank": 4,
+    "feature": "Meal regularity",
+    "importance": 0.05804963960691216,
+    "mean_shap": 0.00450856292926873,
+    "direction": "positive",
+    "class": "Moderate",
+    "class_label": 1
+  },
+  {
+    "rank": 5,
+    "feature": "Physical activity",
+    "importance": 0.04763609767477503,
+    "mean_shap": -0.002413733864188813,
+    "direction": "negative",
+    "class": "Moderate",
+    "class_label": 1
+  },
+  {
+    "rank": 6,
+    "feature": "Age",
+    "importance": 0.04583559982467709,
+    "mean_shap": -0.009688238058767555,
+    "direction": "negative",
+    "class": "Moderate",
+    "class_label": 1
+  },
+  {
+    "rank": 7,
+    "feature": "Social interaction",
+    "importance": 0.020905743735449928,
+    "mean_shap": -0.00023801110126240931,
+    "direction": "negative",
+    "class": "Moderate",
+    "class_label": 1
+  },
+  {
+    "rank": 8,
+    "feature": "cat__Preferred_Support_Talking to someone",
+    "importance": 0.018941657745866623,
+    "mean_shap": -0.002564423071350212,
+    "direction": "negative",
+    "class": "Moderate",
+    "class_label": 1
+  },
+  {
+    "rank": 9,
+    "feature": "cat__Preferred_Support_Journaling",
+    "importance": 0.015526579115973714,
+    "mean_shap": 0.002218882006011797,
+    "direction": "positive",
+    "class": "Moderate",
+    "class_label": 1
+  },
+  {
+    "rank": 10,
+    "feature": "Year of study",
+    "importance": 0.01330498552960598,
+    "mean_shap": 0.00048080863234391084,
+    "direction": "positive",
+    "class": "Moderate",
+    "class_label": 1
+  },
+  {
+    "rank": 1,
+    "feature": "Help-seeking behavior",
+    "importance": 0.053027946713599665,
+    "mean_shap": -0.006240288563844413,
+    "direction": "negative",
+    "class": "High",
+    "class_label": 2
+  },
+  {
+    "rank": 2,
+    "feature": "Screen time",
+    "importance": 0.032528177902586795,
+    "mean_shap": -0.00028224108773707165,
+    "direction": "negative",
+    "class": "High",
+    "class_label": 2
+  },
+  {
+    "rank": 3,
+    "feature": "Sleep duration",
+    "importance": 0.025859278898704288,
+    "mean_shap": -0.0005314545292527979,
+    "direction": "negative",
+    "class": "High",
+    "class_label": 2
+  },
+  {
+    "rank": 4,
+    "feature": "Physical activity",
+    "importance": 0.023000403293909007,
+    "mean_shap": -0.0010541909707021014,
+    "direction": "negative",
+    "class": "High",
+    "class_label": 2
+  },
+  {
+    "rank": 5,
+    "feature": "Meal regularity",
+    "importance": 0.01643965595416577,
+    "mean_shap": 0.0005072698377651183,
+    "direction": "positive",
+    "class": "High",
+    "class_label": 2
+  },
+  {
+    "rank": 6,
+    "feature": "Social interaction",
+    "importance": 0.015461856457080324,
+    "mean_shap": -2.477652582789187e-06,
+    "direction": "negative",
+    "class": "High",
+    "class_label": 2
+  },
+  {
+    "rank": 7,
+    "feature": "Age",
+    "importance": 0.007960674701637246,
+    "mean_shap": -0.001768135807596774,
+    "direction": "negative",
+    "class": "High",
+    "class_label": 2
+  },
+  {
+    "rank": 8,
+    "feature": "Year of study",
+    "importance": 0.007869046915305624,
+    "mean_shap": -9.386636427032784e-05,
+    "direction": "negative",
+    "class": "High",
+    "class_label": 2
+  },
+  {
+    "rank": 9,
+    "feature": "Gender",
+    "importance": 0.004267485057321419,
+    "mean_shap": -0.0002262807610461915,
+    "direction": "negative",
+    "class": "High",
+    "class_label": 2
+  },
+  {
+    "rank": 10,
+    "feature": "cat__Preferred_Support_Journaling",
+    "importance": 0.0035238834507904937,
+    "mean_shap": -0.0003220283066444093,
+    "direction": "negative",
+    "class": "High",
+    "class_label": 2
+  },
+  {
+    "rank": 1,
+    "feature": "Help-seeking behavior",
+    "importance": 0.1587291757443044,
+    "mean_shap": 0.00011941582348765953,
+    "direction": "positive",
+    "class": "Critical",
+    "class_label": 3
+  },
+  {
+    "rank": 2,
+    "feature": "Sleep duration",
+    "importance": 0.08495010916468017,
+    "mean_shap": 0.0014016140378321044,
+    "direction": "positive",
+    "class": "Critical",
+    "class_label": 3
+  },
+  {
+    "rank": 3,
+    "feature": "Meal regularity",
+    "importance": 0.07300298554680194,
+    "mean_shap": -0.005015832767033852,
+    "direction": "negative",
+    "class": "Critical",
+    "class_label": 3
+  },
+  {
+    "rank": 4,
+    "feature": "Physical activity",
+    "importance": 0.06791162258308549,
+    "mean_shap": 0.0034679248348909167,
+    "direction": "positive",
+    "class": "Critical",
+    "class_label": 3
+  },
+  {
+    "rank": 5,
+    "feature": "Screen time",
+    "importance": 0.061689330159293225,
+    "mean_shap": -0.00010363424083126272,
+    "direction": "negative",
+    "class": "Critical",
+    "class_label": 3
+  },
+  {
+    "rank": 6,
+    "feature": "Age",
+    "importance": 0.041241909184581746,
+    "mean_shap": 0.01145637386636434,
+    "direction": "positive",
+    "class": "Critical",
+    "class_label": 3
+  },
+  {
+    "rank": 7,
+    "feature": "Social interaction",
+    "importance": 0.029447800058237977,
+    "mean_shap": 0.00024048875384519863,
+    "direction": "positive",
+    "class": "Critical",
+    "class_label": 3
+  },
+  {
+    "rank": 8,
+    "feature": "cat__Preferred_Support_Talking to someone",
+    "importance": 0.020254445906471248,
+    "mean_shap": 0.0027421553634239854,
+    "direction": "positive",
+    "class": "Critical",
+    "class_label": 3
+  },
+  {
+    "rank": 9,
+    "feature": "cat__Preferred_Support_Journaling",
+    "importance": 0.01905046256676421,
+    "mean_shap": -0.0018968536993673893,
+    "direction": "negative",
+    "class": "Critical",
+    "class_label": 3
+  },
+  {
+    "rank": 10,
+    "feature": "cat__Preferred_Support_Short videos",
+    "importance": 0.01119431728163435,
+    "mean_shap": 0.002939048214657965,
+    "direction": "positive",
+    "class": "Critical",
+    "class_label": 3
+  }
+]

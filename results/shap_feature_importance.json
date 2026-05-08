@@ -1,0 +1,107 @@
+[
+  {
+    "feature": "Help-seeking behavior",
+    "importance": 0.04186968793441439,
+    "shap_value": -0.0005021763070863711,
+    "direction": "negative",
+    "rank": 1
+  },
+  {
+    "feature": "Help-seeking behavior",
+    "importance": 0.035895560149228484,
+    "shap_value": 0.0024555514567254143,
+    "direction": "positive",
+    "rank": 2
+  },
+  {
+    "feature": "Sleep duration",
+    "importance": 0.035429010901437456,
+    "shap_value": 0.0113511108645195,
+    "direction": "positive",
+    "rank": 3
+  },
+  {
+    "feature": "Sleep duration",
+    "importance": 0.03352010771737796,
+    "shap_value": 0.010948460519371544,
+    "direction": "positive",
+    "rank": 4
+  },
+  {
+    "feature": "Meal regularity",
+    "importance": 0.029746405106654814,
+    "shap_value": -0.0017808564443313212,
+    "direction": "negative",
+    "rank": 5
+  },
+  {
+    "feature": "Meal regularity",
+    "importance": 0.02567292971946582,
+    "shap_value": -0.0023250415091588374,
+    "direction": "negative",
+    "rank": 6
+  },
+  {
+    "feature": "Screen time",
+    "importance": 0.025458363716285928,
+    "shap_value": 0.0030492090824770298,
+    "direction": "positive",
+    "rank": 7
+  },
+  {
+    "feature": "Screen time",
+    "importance": 0.02534176465393272,
+    "shap_value": 0.0038651441410687028,
+    "direction": "positive",
+    "rank": 8
+  },
+  {
+    "feature": "Social interaction",
+    "importance": 0.020398350765875185,
+    "shap_value": 0.004420278998008827,
+    "direction": "positive",
+    "rank": 9
+  },
+  {
+    "feature": "Screen time",
+    "importance": 0.017428200097026843,
+    "shap_value": 0.002501257470113259,
+    "direction": "positive",
+    "rank": 10
+  },
+  {
+    "feature": "Physical activity",
+    "importance": 0.015742205509336325,
+    "shap_value": -0.0025229535760570203,
+    "direction": "negative",
+    "rank": 11
+  },
+  {
+    "feature": "Social interaction",
+    "importance": 0.014340222289817255,
+    "shap_value": 0.0009841462254915965,
+    "direction": "positive",
+    "rank": 12
+  },
+  {
+    "feature": "Year of study",
+    "importance": 0.01263449456671528,
+    "shap_value": 0.0006226423288379136,
+    "direction": "positive",
+    "rank": 13
+  },
+  {
+    "feature": "Screen time",
+    "importance": 0.012382711105199522,
+    "shap_value": 0.007816249803803722,
+    "direction": "positive",
+    "rank": 14
+  },
+  {
+    "feature": "Social interaction",
+    "importance": 0.011413372217753964,
+    "shap_value": -0.0007836890835582706,
+    "direction": "negative",
+    "rank": 15
+  }
+]

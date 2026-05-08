@@ -1,0 +1,77 @@
+{
+  "Logistic Regression": {
+    "model_name": "Logistic Regression",
+    "model_type": "Binary Classifier",
+    "timestamp": "2025-12-15T18:37:49.374084",
+    "performance": {
+      "accuracy": 0.84,
+      "precision": 0.9,
+      "recall": 0.875,
+      "f1": 0.8873239436619719,
+      "roc_auc": 0.9077380952380952,
+      "best_params": "Default"
+    },
+    "hyperparameters": {
+      "C": 1.0,
+      "class_weight": null,
+      "dual": false,
+      "fit_intercept": true,
+      "intercept_scaling": 1,
+      "l1_ratio": null,
+      "max_iter": 1000,
+      "multi_class": "auto",
+      "n_jobs": null,
+      "penalty": "l2",
+      "random_state": 42,
+      "solver": "lbfgs",
+      "tol": 0.0001,
+      "verbose": 0,
+      "warm_start": false
+    },
+    "top_features": null,
+    "interpretation_methods": [
+      "SHAP",
+      "LIME"
+    ],
+    "intended_use": "Early detection of mental health risks in university students",
+    "limitations": "Based on self-reported data, should not replace clinical diagnosis",
+    "ethical_considerations": "Data anonymized, no personal identifiers stored"
+  },
+  "Decision Tree": {
+    "model_name": "Decision Tree",
+    "model_type": "Multi-class Classifier",
+    "timestamp": "2025-12-15T18:37:49.399290",
+    "performance": {
+      "accuracy": 0.6527777777777778,
+      "precision_macro": 0.577020202020202,
+      "recall_macro": 0.5400765507148486,
+      "f1_macro": 0.544899544899545,
+      "precision_weighted": 0.6676136363636364,
+      "recall_weighted": 0.6527777777777778,
+      "f1_weighted": 0.6540959040959042,
+      "best_params": "Default"
+    },
+    "hyperparameters": {
+      "ccp_alpha": 0.0,
+      "class_weight": null,
+      "criterion": "gini",
+      "max_depth": null,
+      "max_features": null,
+      "max_leaf_nodes": null,
+      "min_impurity_decrease": 0.0,
+      "min_samples_leaf": 1,
+      "min_samples_split": 2,
+      "min_weight_fraction_leaf": 0.0,
+      "random_state": 42,
+      "splitter": "best"
+    },
+    "top_features": null,
+    "interpretation_methods": [
+      "SHAP",
+      "LIME"
+    ],
+    "intended_use": "Early detection of mental health risks in university students",
+    "limitations": "Based on self-reported data, should not replace clinical diagnosis",
+    "ethical_considerations": "Data anonymized, no personal identifiers stored"
+  }
+}

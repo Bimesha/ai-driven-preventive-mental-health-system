@@ -1,0 +1,122 @@
+[
+  {
+    "feature": "Help-seeking behavior",
+    "importance": 0.34068385883020136,
+    "shap_value": 0.1368628027078256,
+    "coefficient": 0.7826863649609309,
+    "direction": "positive",
+    "rank": 1
+  },
+  {
+    "feature": "Help-seeking behavior",
+    "importance": 0.33994636016072965,
+    "shap_value": 0.13597731803550675,
+    "coefficient": -0.7824830113603801,
+    "direction": "positive",
+    "rank": 2
+  },
+  {
+    "feature": "Social interaction",
+    "importance": 0.2794791674818721,
+    "shap_value": 0.11965315967182961,
+    "coefficient": 0.8733054239459872,
+    "direction": "positive",
+    "rank": 3
+  },
+  {
+    "feature": "Physical activity",
+    "importance": 0.25430219173496754,
+    "shap_value": 0.061477808659770074,
+    "coefficient": -0.29584068432875776,
+    "direction": "positive",
+    "rank": 4
+  },
+  {
+    "feature": "Social interaction",
+    "importance": 0.2526147172946629,
+    "shap_value": 0.07959707899865201,
+    "coefficient": -0.6226264495010999,
+    "direction": "positive",
+    "rank": 5
+  },
+  {
+    "feature": "Meal regularity",
+    "importance": 0.22210458915908105,
+    "shap_value": 0.036537440833040544,
+    "coefficient": -0.5133915453960636,
+    "direction": "positive",
+    "rank": 6
+  },
+  {
+    "feature": "Meal regularity",
+    "importance": 0.2215098628544686,
+    "shap_value": 0.03645774003705613,
+    "coefficient": 0.5135948989966143,
+    "direction": "positive",
+    "rank": 7
+  },
+  {
+    "feature": "Sleep duration",
+    "importance": 0.21837414720036968,
+    "shap_value": 0.07747944463138634,
+    "coefficient": 0.48971076315800766,
+    "direction": "positive",
+    "rank": 8
+  },
+  {
+    "feature": "Sleep duration",
+    "importance": 0.21803156537940935,
+    "shap_value": 0.07775614697715669,
+    "coefficient": -0.489507409557456,
+    "direction": "positive",
+    "rank": 9
+  },
+  {
+    "feature": "Screen time",
+    "importance": 0.2150753112816188,
+    "shap_value": 0.08426990227085587,
+    "coefficient": -0.4638870330671442,
+    "direction": "positive",
+    "rank": 10
+  },
+  {
+    "feature": "Screen time",
+    "importance": 0.214762573353069,
+    "shap_value": 0.08398230199422921,
+    "coefficient": 0.46409038666769575,
+    "direction": "positive",
+    "rank": 11
+  },
+  {
+    "feature": "Screen time",
+    "importance": 0.16758694124464232,
+    "shap_value": 0.04407986713511348,
+    "coefficient": -0.5871300915523556,
+    "direction": "positive",
+    "rank": 12
+  },
+  {
+    "feature": "Year of study",
+    "importance": 0.15020975317736227,
+    "shap_value": -0.025972546056725495,
+    "coefficient": -0.5066285316758701,
+    "direction": "negative",
+    "rank": 13
+  },
+  {
+    "feature": "Sleep duration",
+    "importance": 0.13215739851949657,
+    "shap_value": 0.028984885285868085,
+    "coefficient": 0.3295154777798014,
+    "direction": "positive",
+    "rank": 14
+  },
+  {
+    "feature": "Social interaction",
+    "importance": 0.1308531487342227,
+    "shap_value": -0.004060882168018668,
+    "coefficient": 0.37005082359723784,
+    "direction": "negative",
+    "rank": 15
+  }
+]

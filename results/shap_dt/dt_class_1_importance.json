@@ -1,0 +1,92 @@
+[
+  {
+    "feature": "Help-seeking behavior",
+    "importance": 0.11684657492524508,
+    "shap_value": 0.012241745480713558,
+    "direction": "positive",
+    "class": "Moderate",
+    "class_label": 1,
+    "rank": 1
+  },
+  {
+    "feature": "Meal regularity",
+    "importance": 0.05804963960691216,
+    "shap_value": 0.00901712585853746,
+    "direction": "positive",
+    "class": "Moderate",
+    "class_label": 1,
+    "rank": 2
+  },
+  {
+    "feature": "Physical activity",
+    "importance": 0.04763609767477503,
+    "shap_value": -0.012068669320944065,
+    "direction": "negative",
+    "class": "Moderate",
+    "class_label": 1,
+    "rank": 3
+  },
+  {
+    "feature": "Age",
+    "importance": 0.04583559982467709,
+    "shap_value": -0.009688238058767555,
+    "direction": "negative",
+    "class": "Moderate",
+    "class_label": 1,
+    "rank": 4
+  },
+  {
+    "feature": "Sleep duration",
+    "importance": 0.03837562785614512,
+    "shap_value": 0.002038935448869992,
+    "direction": "positive",
+    "class": "Moderate",
+    "class_label": 1,
+    "rank": 5
+  },
+  {
+    "feature": "Sleep duration",
+    "importance": 0.025255157414829515,
+    "shap_value": -0.008130052008925205,
+    "direction": "negative",
+    "class": "Moderate",
+    "class_label": 1,
+    "rank": 6
+  },
+  {
+    "feature": "Screen time",
+    "importance": 0.01975489424449454,
+    "shap_value": 0.003724161248294265,
+    "direction": "positive",
+    "class": "Moderate",
+    "class_label": 1,
+    "rank": 7
+  },
+  {
+    "feature": "Screen time",
+    "importance": 0.019465040650406506,
+    "shap_value": -0.001169588135441795,
+    "direction": "negative",
+    "class": "Moderate",
+    "class_label": 1,
+    "rank": 8
+  },
+  {
+    "feature": "cat__Preferred_Support_Talking to someone",
+    "importance": 0.018941657745866623,
+    "shap_value": -0.002564423071350212,
+    "direction": "negative",
+    "class": "Moderate",
+    "class_label": 1,
+    "rank": 9
+  },
+  {
+    "feature": "Social interaction",
+    "importance": 0.018922736849590647,
+    "shap_value": -0.0032632914076508018,
+    "direction": "negative",
+    "class": "Moderate",
+    "class_label": 1,
+    "rank": 10
+  }
+]

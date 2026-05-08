@@ -1,0 +1,106 @@
+[
+  {
+    "rank": 1,
+    "feature": "Screen time",
+    "importance": 1.324865700415807,
+    "mean_shap": 0.018894784329704845,
+    "coefficient": 2.7730036438845428e-05,
+    "direction": "positive"
+  },
+  {
+    "rank": 2,
+    "feature": "Social interaction",
+    "importance": 1.2437536872513504,
+    "mean_shap": 0.013039920040895107,
+    "coefficient": 2.0335360055157016e-05,
+    "direction": "positive"
+  },
+  {
+    "rank": 3,
+    "feature": "Sleep duration",
+    "importance": 0.745855549520706,
+    "mean_shap": 0.028337192196550707,
+    "coefficient": 5.810102872898832e-05,
+    "direction": "positive"
+  },
+  {
+    "rank": 4,
+    "feature": "Help-seeking behavior",
+    "importance": 0.680192041612149,
+    "mean_shap": 0.1359160724130569,
+    "coefficient": 0.0001016768002753965,
+    "direction": "positive"
+  },
+  {
+    "rank": 5,
+    "feature": "Meal regularity",
+    "importance": 0.4434749246032458,
+    "mean_shap": 0.036317221979578616,
+    "coefficient": 0.00010167680027534098,
+    "direction": "positive"
+  },
+  {
+    "rank": 6,
+    "feature": "Physical activity",
+    "importance": 0.40750453970593825,
+    "mean_shap": 0.008700238760137018,
+    "coefficient": -0.05912746614564118,
+    "direction": "positive"
+  },
+  {
+    "rank": 7,
+    "feature": "Year of study",
+    "importance": 0.3086370493453332,
+    "mean_shap": -0.0046358687268490606,
+    "coefficient": 5.083840013775376e-05,
+    "direction": "negative"
+  },
+  {
+    "rank": 8,
+    "feature": "Gender",
+    "importance": 0.11990989671912974,
+    "mean_shap": -0.0007282008808757595,
+    "coefficient": 6.778453351697726e-05,
+    "direction": "negative"
+  },
+  {
+    "rank": 9,
+    "feature": "cat__Preferred_Support_Short videos",
+    "importance": 0.09049246071830211,
+    "mean_shap": 0.0405506928888237,
+    "coefficient": -0.31961693258811347,
+    "direction": "positive"
+  },
+  {
+    "rank": 10,
+    "feature": "cat__Preferred_Support_Talking to someone",
+    "importance": 0.07723931044781408,
+    "mean_shap": 0.029439162518418573,
+    "coefficient": 0.19586257008979943,
+    "direction": "positive"
+  },
+  {
+    "rank": 11,
+    "feature": "cat__Preferred_Support_Journaling",
+    "importance": 0.04202448328549181,
+    "mean_shap": -0.019864095493408472,
+    "coefficient": 0.12866232423023097,
+    "direction": "negative"
+  },
+  {
+    "rank": 12,
+    "feature": "Age",
+    "importance": 0.023624205337515764,
+    "mean_shap": 0.008759640851452047,
+    "coefficient": 0.029276962190661317,
+    "direction": "positive"
+  },
+  {
+    "rank": 13,
+    "feature": "cat__Preferred_Support_Motivational text",
+    "importance": 0.002952774639932959,
+    "mean_shap": -0.00012398284143545746,
+    "coefficient": -0.004704608131366553,
+    "direction": "negative"
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "feature": "Help-seeking behavior",
+    "moderate_shap": 0.012241745480713558,
+    "high_shap": -0.012480577127688826,
+    "difference": -0.024722322608402382,
+    "interpretation": "More important for Moderate risk"
+  },
+  {
+    "feature": "Screen time",
+    "moderate_shap": 0.011084066302053962,
+    "high_shap": -0.00012047898154406487,
+    "difference": -0.011204545283598027,
+    "interpretation": "More important for Moderate risk"
+  },
+  {
+    "feature": "Screen time",
+    "moderate_shap": 0.003724161248294265,
+    "high_shap": -0.004462251570980246,
+    "difference": -0.008186412819274512,
+    "interpretation": "More important for Moderate risk"
+  },
+  {
+    "feature": "Meal regularity",
+    "moderate_shap": 0.00901712585853746,
+    "high_shap": 0.0010145396755302366,
+    "difference": -0.008002586183007225,
+    "interpretation": "More important for Moderate risk"
+  },
+  {
+    "feature": "Age",
+    "moderate_shap": -0.009688238058767555,
+    "high_shap": -0.001768135807596774,
+    "difference": 0.00792010225117078,
+    "interpretation": "More important for High risk"
+  },
+  {
+    "feature": "Sleep duration",
+    "moderate_shap": -0.008130052008925205,
+    "high_shap": -0.0005709566465695137,
+    "difference": 0.007559095362355691,
+    "interpretation": "More important for High risk"
+  },
+  {
+    "feature": "Year of study",
+    "moderate_shap": 0.0048539935674082,
+    "high_shap": -0.0024269967837041006,
+    "difference": -0.007280990351112301,
+    "interpretation": "More important for Moderate risk"
+  },
+  {
+    "feature": "Physical activity",
+    "moderate_shap": -0.012068669320944065,
+    "high_shap": -0.005270954853510507,
+    "difference": 0.006797714467433559,
+    "interpretation": "More important for High risk"
+  },
+  {
+    "feature": "Sleep duration",
+    "moderate_shap": 0.002038935448869992,
+    "high_shap": -0.003149225058200072,
+    "difference": -0.005188160507070064,
+    "interpretation": "More important for Moderate risk"
+  },
+  {
+    "feature": "Year of study",
+    "moderate_shap": -0.002930759038032557,
+    "high_shap": 0.0020515313266227892,
+    "difference": 0.004982290364655346,
+    "interpretation": "More important for High risk"
+  }
+]
